@@ -1,0 +1,22 @@
+name: Mirror to private repo
+on: push
+
+concurrency: mirror-private
+
+jobs:
+  mirror:
+    # this file is mirrored too; stop the copy from running in the private repo
+    if: github.repository == 'ascendedent/marketing-stack'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - env:
+          KEY: ${{ secrets.PRIVATE_MIRROR_KEY }}
+        run: |
+          install -m 600 /dev/null ~/mirror_key
+          echo "$KEY" > ~/mirror_key
+          # not forced on purpose: a commit made directly in the private repo fails this run instead of being overwritten
+          GIT_SSH_COMMAND="ssh -i ~/mirror_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new" \
+            git push git@github.com:ascendedent/marketing-stack-private.git "$GITHUB_SHA:$GITHUB_REF"

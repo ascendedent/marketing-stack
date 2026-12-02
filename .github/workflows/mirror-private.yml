@@ -17,6 +17,17 @@ jobs:
         run: |
           install -m 600 /dev/null ~/mirror_key
           echo "$KEY" > ~/mirror_key
-          # not forced on purpose: a commit made directly in the private repo fails this run instead of being overwritten
-          GIT_SSH_COMMAND="ssh -i ~/mirror_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new" \
-            git push git@github.com:ascendedent/marketing-stack-private.git "$GITHUB_SHA:$GITHUB_REF"
+          export GIT_SSH_COMMAND="ssh -i ~/mirror_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+          private=git@github.com:ascendedent/marketing-stack-private.git
+          if [ "$GITHUB_REF" = refs/heads/main ]; then
+            # private main = public main + one generated commit holding the built plugin,
+            # so it is forced: anything committed directly to private main is overwritten
+            git submodule update --init --depth 1
+            sh scripts/build-plugin.sh
+            git add -A plugins .claude-plugin
+            git -c user.name="mirror" -c user.email="mirror@users.noreply.github.com" \
+              commit -q -m "Build self-contained plugin from $GITHUB_SHA"
+            git push --force "$private" HEAD:refs/heads/main
+          else
+            git push "$private" "$GITHUB_SHA:$GITHUB_REF"
+          fi

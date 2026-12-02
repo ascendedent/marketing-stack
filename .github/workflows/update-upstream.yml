@@ -1,0 +1,20 @@
+name: Update upstream skills
+on:
+  schedule:
+    - cron: "0 13 * * 1" # Mondays 13:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    # this file is mirrored too; stop the copy from running in the private repo
+    if: github.repository == 'ascendedent/marketing-stack'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: sh scripts/update-upstream.sh

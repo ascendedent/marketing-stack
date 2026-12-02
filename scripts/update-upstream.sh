@@ -35,6 +35,13 @@ git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bo
   commit -q -m "Update upstream skills"
 git push -q --force origin "$branch"
 
+# show the result in the pull request's checks, not just its description
+# (a pull request opened by the workflow's own token starts no pull_request workflows, so post it directly)
+state=success; desc="No known-bad patterns found"
+[ "$flagged" -eq 1 ] && { state=failure; desc="Flagged lines need review, see the description"; }
+gh api -X POST "repos/{owner}/{repo}/statuses/$(git rev-parse HEAD)" \
+  -f state="$state" -f context="security check" -f description="$desc" > /dev/null
+
 title="Update upstream skills"
 [ "$flagged" -eq 1 ] && title="NEEDS REVIEW: update upstream skills"
 if gh pr view "$branch" --json state -q .state 2>/dev/null | grep -q OPEN; then

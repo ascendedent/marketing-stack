@@ -1,8 +1,9 @@
 #!/bin/sh
 # Rebuilds plugins/marketing-stack: every skill as real files, plus CREDITS.md and
 # the sources' licences. Claude's plugin marketplace on claude.ai can't follow links
-# into git submodules, so the plugin has to carry copies. Run after updating
-# submodules, in a checkout with no stray untracked files, and commit the result.
+# into git submodules, so the plugin has to carry copies. The mirror workflow
+# runs this on every push to main and commits any change. To run it by hand, use a
+# checkout with no stray untracked files, because it copies whatever is there.
 set -eu
 cd "$(dirname "$0")/.."
 out=plugins/marketing-stack

@@ -110,7 +110,7 @@ into `.env` themselves and never into a chat.
 
 ```sh
 git submodule update --remote --depth 1   # pull the latest from every source
-sh scripts/build-plugin.sh                 # refresh the copies in plugins/marketing-stack, then commit
+# push to main and the copies in plugins/marketing-stack are rebuilt and committed for you
 git add vendor && git commit -m "Update skills"
 ```
 

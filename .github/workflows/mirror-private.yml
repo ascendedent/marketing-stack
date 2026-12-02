@@ -1,7 +1,10 @@
-name: Mirror to private repo
+name: Rebuild plugin copies and mirror to private repo
 on: push
 
 concurrency: mirror-private
+
+permissions:
+  contents: write
 
 jobs:
   mirror:
@@ -17,6 +20,21 @@ jobs:
         run: |
           install -m 600 /dev/null ~/mirror_key
           echo "$KEY" > ~/mirror_key
+          private=git@github.com:ascendedent/marketing-stack-private.git
+          ssh="ssh -i ~/mirror_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+          if [ "$GITHUB_REF" = refs/heads/main ]; then
+            git submodule update --init --depth 1
+            sh scripts/build-plugin.sh
+            git add -A plugins
+            if ! git diff --cached --quiet; then
+              git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+                commit -q -m "Rebuild plugin copies"
+              # a push made with the workflow's own token starts no new run, so the mirror push below carries this commit
+              git push origin HEAD:main
+            fi
+            ref=HEAD
+          else
+            ref=$GITHUB_SHA
+          fi
           # not forced on purpose: a commit made directly in the private repo fails this run instead of being overwritten
-          GIT_SSH_COMMAND="ssh -i ~/mirror_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new" \
-            git push git@github.com:ascendedent/marketing-stack-private.git "$GITHUB_SHA:$GITHUB_REF"
+          GIT_SSH_COMMAND="$ssh" git push "$private" "$ref:$GITHUB_REF"

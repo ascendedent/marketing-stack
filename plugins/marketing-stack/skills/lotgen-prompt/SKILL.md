@@ -43,6 +43,8 @@ your words          the stored prompt, clauses already spliced in
   + camera          lens, aperture, move       (update_scene camera)
   + look            genre, film stock, lighting, palette, move-set, note
   + legend          References, in order: 1. hero; 2. packshot.
+                    (on Seedance: "@Image1 is the person: take ...", one
+                    tagged sentence a picture; lotgen-refs)
 ```
 
 Four consequences worth having in hand before you touch anything:
@@ -166,7 +168,7 @@ as the only place a requirement is written down.
 
 **The exception: sound, on a native-audio model.** Seedance adds a score and
 voices whoever is on screen unless told otherwise, and a positive sound
-description alone did not stop it. What held on the BUL run (2026-10-27,
+description alone did not stop it. What held on one product ad run (2026-10-27,
 Seedance 2.5 in Higgsfield) was a closed list that names the silence and
 then everything that IS heard:
 
@@ -210,8 +212,8 @@ out.
 
 ## THE OTHER MODE: SEVERAL SETUPS IN ONE CLIP
 
-Seedance 2.x can cut inside one clip when the prompt says where. On the BUL
-run (2026-10-27, Seedance 2.5 in Higgsfield) every comedy and performance
+Seedance 2.x can cut inside one clip when the prompt says where. On one
+product ad run (2026-10-27, Seedance 2.5 in Higgsfield) every comedy and performance
 scene was one 5 to 12 second clip of three to eight setups joined by hard
 cuts, under one continuous voice-over added in the edit, and it was the best
 ad made with this stack. Use it for **performance and comedy beats under a
@@ -225,10 +227,12 @@ The anatomy, in this order:
    *"Vertical 9:16 cinematic comedy, photoreal, shot like a premium film on
    macro and wide-angle lenses, 10 seconds, 8 setups joined by hard cuts."*
 2. **Cast:** each person tied to their reference, with the full description
-   repeating the wardrobe anchors. In LOTGEN the legend numbers the
-   references ("References, in order: 1. the person: character sheet; ..."),
-   so name the person as the one in that reference; on a fal row cite it as
-   `@Image1`.
+   repeating the wardrobe anchors. On Seedance LOTGEN's legend tags each
+   reference and says what it supplies ("`@Image1` is the person's character
+   sheet: take the face, hair, build and wardrobe from it"), so name the
+   person by that tag and add only what the legend cannot know (which person
+   is which, in a scene with two); a motion clip is `@Video1`, a track
+   `@Audio1` (lotgen-refs).
 3. **Setting:** tied to its reference, with the weather and the power state.
 4. **Product block,** word for word, when the product is in the scene
    (lotgen-product).
@@ -242,12 +246,101 @@ The anatomy, in this order:
 7. **Sound:** the closed list above, matched to the beats.
 8. **Shots:** `Shot N (a–b s):` shot size, angle, lens, camera move, one
    specific action, then *"Hard cut."* Take the time windows from the pauses
-   in the recorded VO, so each cut lands on a breath; the BUL hook cut at
+   in the recorded VO, so each cut lands on a breath; one hook cut at
    about 3.7 s and 5.7 s because that is where the voice paused.
 
 Two things carry over from single-shot mode unchanged: one action per setup,
 and the line is never in the prompt when the voice is added in the edit (no
 one speaks to camera; *"her lips stay closed throughout"*).
+
+**Every setup in the clip has to land in the same take.** That is the price
+of the mode, and it is why the product's proof never rides inside it. A
+ten-second shower ad (2026-11-20, Seedance 2.5, three setups: his feet on
+the tub floor, his head under the spray, the floor again) came back four
+times, each take wrong in a different setup, at the full clip's price every
+time. Split it when:
+
+- a setup carries the **proof** (the product visibly working, the before and the
+  after): it is its own shot, at 720p or higher, so a miss is re-rolled
+  alone, and fine detail such as thin water does not read at 480p;
+- the shot has a person **and** the product: at most two setups.
+
+---
+
+## SEVEN TRAPS THAT RUIN A TAKE
+
+The first four were each in one prompt on 2026-11-20 and each showed up in
+the takes; the fifth was in every shot of a whole lot the same week. None is the model being random; each is the prompt asking for it.
+
+1. **A sound a face makes moves the mouth.** *"His mouth stays closed, lips
+   sealed"* and, in the sound line, *"one long soft breath out through the
+   nose"*: with sound on, Seedance animated the breath with his mouth in every
+   take. On any model that makes its own sound, a shot whose mouth must stay
+   closed lists no breath, sigh, hum, gulp or swallow. Put those in the edit.
+2. **A device named as how it was filmed shows up in the frame.** *"Filmed
+   on a phone"* in the first line drew a phone in front of his face. On a
+   shot looking at a person, from outside or through someone's eyes, write
+   the look rather than the device: *"raw handheld point-of-view footage,
+   flat, slight compression"*. A selfie or propped style is different: the
+   phone IS the camera there, so say where it is held and put it behind the
+   frame, the way the capture styles do (*"the lens of a phone propped up on
+   a counter, the phone itself behind the camera"*).
+3. **A reference's outfit rides into every shot.** His character sheet shows
+   him in a white T-shirt and jeans, and one take put the jeans on him in the
+   shower. When a scene changes what the person wears (shower, bath, bed,
+   pool, gym), say it as something a camera records (*"bare legs and bare
+   feet, wet skin"*) or use a scene outfit made as an edit of the sheet
+   (lotgen-casting, lotgen-map).
+4. **Undressed scenes trip moderation.** One of the five takes was blocked by
+   Seedance's content moderation: a bare-shouldered man in a shower. Before
+   the first render of a shower, bath, bed or swimwear scene, ask whether to
+   turn the lot's content filter off (lotgen-cost: `update_lot` with
+   `content_filter_off`, EvoLink Seedance 2.0 and 2.5 only, at 1.1x). Every
+   other model keeps its own filter, so there the move is the scene itself: a
+   towel, steam, a frame that stops at the shoulders.
+5. **Never say who is filming.** A board that says *"her grandson films
+   her on his phone"* is describing the footage, not a person to draw.
+   Written into a frame as *"the grandson's phone in the foreground filming
+   Maria"*, it became an over-the-shoulder commercial on every row of a UGC
+   lot (2026-11-18 to 20): a hand, a shoulder, her picture on a screen, a
+   third camera nobody in the story is holding. That is the look people call
+   cinematic AI, and it is the opposite of UGC. All that matters is that it
+   is phone footage: *"raw handheld phone footage from the rear camera, the
+   frame drifting a little and re-centering, flat, slight compression"*, and
+   her eyes on a spot just beside the lens. No grandson, no friend, no "the
+   one filming", no "the person holding the phone", in the shot or in the
+   opening still, because image-to-video continues the frame it is given. An
+   off-screen laugh is a sound, not a person. On a `mobile` lot it is
+   `capture_mount: "handheld_rear"`, chosen when the lot is made
+   (lotgen-lot). When someone asks to *"show the one filming her"*, say once
+   that a visible filmer makes it read as a staged ad, and ask before you
+   make it.
+6. **A fixture with no mount floats.** *"Looking up at his face under the
+   shower head"* gave a round rain head hanging from a ceiling under a
+   skylight, in a tub-shower whose head is on an arm out of the end wall
+   (a tub-shower lot, 2026-11-20). The model puts a named thing
+   where the frame has room for it. Say where it is mounted, as the
+   location map's `layout` does: *"the shower head on its chrome arm out of
+   the end wall, above and behind his head"*. When the camera stands where
+   the fixture is (the view from the shower head down onto his face), the
+   fixture is not in the frame: say what is behind him instead (*"the far
+   end of the tub and the curtain on the open side"*).
+7. **The map is a layout reference, not a background: tag the angle and
+   write the view.** On a Seedance clip with no panel named and no view in
+   words, the map's front panel came back as a flat photo behind him: he
+   stood in front of the tub instead of in it, and a second shower head
+   appeared where the prompt put one *"at the right edge of frame"*
+   (a tub-shower lot, 2026-11-20). LOTGEN now tells the model the
+   map is the layout to build the room from, never a picture to put behind
+   the person, and names the shot's closest panel. Your half, on every
+   shot, still or clip: set `location_angle` to the panel closest to the
+   camera, and write the view in words: where the camera is, what it faces,
+   and what is behind the subject (*"the phone propped on the window sill
+   at shoulder height, facing him across the tub; behind him the left end
+   wall with the shower head on its chrome arm above his head, the valve
+   below it"*). A camera no panel stands at still names the closest one and
+   says where it really is. And place a fixture by its mount, never by the
+   frame (*"at the right edge of frame"* adds a second one there).
 
 ---
 
@@ -352,3 +445,12 @@ it would have been typed once instead of six times.
 7. Identity carried by a reference rather than by a description?
 8. Priced with `estimate_render` or a `dry_run`, and said out loud that nothing
    has rendered and nothing has been spent?
+9. Clear of the seven traps: no sound a closed mouth would have to make, no
+   "filmed on a phone" on a shot looking at a person (a selfie or propped
+   phone stays behind the frame), the scene's own wardrobe stated, a
+   moderation-prone scene asked about before it renders, and nobody named as
+   the one filming, in the shot or its opening still? Every fixture in the
+   frame named with its mount, and none in the frame the camera stands in?
+   Every shot's `location_angle` set and its view written out: where the
+   camera is, what it faces, what is behind the subject?
+   Is the product's proof its own shot?

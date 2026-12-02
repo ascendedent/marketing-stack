@@ -7,8 +7,11 @@ description: >
   mid-move", "it looks like a photo with a wobble", "make it feel handheld", "why did it
   orbit when I asked for a pan", "the movement doesn't read on a phone", "add motion
   blur", or when a take came back where nothing happens, or where everything happens at
-  once. Read before setting a shot's move, a lot's move-set, or writing any sentence with
-  a verb of movement in it. Deciding movement is free; only rendering spends.
+  once. Also when the user has FOOTAGE whose movement they want: "make it move like this
+  video", "copy the motion from this clip", "use this dance", "follow this camera move",
+  "swap the person in this video". Read before setting a shot's move, a lot's move-set, or
+  writing any sentence with a verb of movement in it. Deciding movement is free; only
+  rendering spends.
 ---
 
 # Movement
@@ -453,12 +456,85 @@ irregular, so write it as events with reasons (*the frame dips on the reach for
 the jar and re-centres on the way back up*), not as a constant sway. A phone
 propped on a counter does not shake at all; the person moves to it. On a
 `mobile` lot that is `capture_mount`, chosen at creation: selfie_arm,
-selfie_stick, propped, pov_hands or car, each with its own optics and
+selfie_stick, propped, pov_hands, car or handheld_rear, each with its own optics and
 motion on every shot, and left out the phone is handheld with the selfie lens
 read off the beat. A mount settles the camera, not the person, so the events
 above are still yours to write. If the ai-video-performance and
 ai-video-capture-styles skills are installed, they cover subject performance
 and the phone rigs in full.
+
+---
+
+## MOTION FROM FOOTAGE: A REFERENCE CLIP
+
+Everything above is motion described in words. When the user already has the
+movement on video (a dance, a hand gesture, a camera move, a product spin, a
+performance), attach the clip to the shot and let the model take it from
+there. **Which model decides what "take it from there" means**, and the three
+families do different jobs:
+
+| the user wants | model | what the clip does | the shot's length |
+|--|--|--|--|
+| this shot, moving the way that clip moves: its camera move, its choreography, its timing, with the look, person and set from the pictures | **Seedance 2.0 or 2.5** (EvoLink, fal, or ARK direct) | one reference among the pictures (and tracks); the prompt says what to take from it | the duration you set |
+| my person performs exactly what the person in the clip does | **Kling 3.0 Motion Control** (EvoLink), **Wan Animate Move** or **Wan Motion** (fal) | the performance, applied to the person in your picture | the clip's length; the shot's duration is ignored |
+| the person in this footage replaced by mine, everything else kept | **Wan Animate Replace** (fal) | the whole scene; only the person changes | the clip's length |
+| change something in a clip LOTGEN already rendered | not a reference at all | `edit_take_video` or `restyle_take` (lotgen-post) | the take's |
+
+The motion-transfer rows need a picture of the person as well as the clip,
+and refuse the clip alone by name. Kling 3.0 Motion Control is the one with
+paid runs behind its price.
+
+### Seedance motion, step by step
+
+1. **Attach the clip to the shot**: `set_scene_refs` with its public URL,
+   `import_from_drive` into the shot, or the editor's reference strip. One clip
+   per shot; a second one is not sent.
+2. **Attach the pictures that say who and where**, as for any Seedance
+   reference shot (lotgen-refs). The clip supplies movement; it is a poor
+   source of identity, and on ARK a real person in it is refused (below).
+3. **Point the shot at Seedance**: provider evolink, fal or seedance, model
+   Seedance 2.0 or 2.5. With a clip on it the shot goes to that model's
+   reference route on its own; you do not pick a different model id.
+4. **Say in the prompt what to take from the clip**, as a destination like any
+   other move: *"Follow the camera move and the timing of the reference video:
+   a slow push that ends on her hands. The woman and the kitchen are from the
+   reference pictures."* On fal cite them as `@Video1` and `@Image1`; on EvoLink
+   and ARK name them in plain words. A clip with no sentence about it is a
+   suggestion the model may take any part of.
+5. **Quote before rendering**: `estimate_render` with `mode: v2v` and
+   `input_video_sec` set to the clip's length, or a `dry_run` on the shot.
+
+**What it costs.** The clip's own seconds are billed on Seedance, and on
+EvoLink in a way worth knowing before choosing the clip's length: EvoLink
+bills the output **plus the longer of the clip and the output**, to the tenth
+of a second, at a cheaper per-second rate than a picture-only render (2.0 at
+720p about $0.121 a second against $0.199). A 5 s render from a 3 s clip bills
+10 s, about $1.21 at 720p; from a 9 s clip it bills 14 s. **Trim the clip to
+the movement you need** before attaching it.
+fal and ARK add the clip's seconds at their with-video rate. A track
+(reference audio) adds nothing anywhere.
+
+**What refuses, before anything is spent or at the provider:**
+
+- **The clip's length**: 2 to 15 s on Seedance 2.0, 2 to 30 s on 2.5,
+  refused by name at the quote.
+- **ARK and real people**: ARK refuses a clip of a real person unless
+  Seedance made it in the last 30 days. Footage of a real person goes through
+  EvoLink or fal.
+- **The provider's own rules on the file**, which are refused only after the
+  upload: fal's Seedance 2.0 wants the clip between about 480p and 720p; ARK
+  wants 24 to 60 fps and an aspect between 0.4 and 2.5.
+- **An opening frame on the same shot is not pinned.** A clip sends the shot
+  to the reference route, where `set_start_frame` goes along as the first
+  reference picture, tagged the first frame on Seedance (a close redraw;
+  lotgen-refs), rather than as frame one. If frame one must be exact, do not
+  combine the two.
+
+**Not measured yet.** No paid Seedance render with a motion clip has run
+(2026-11-18), so how closely 2.0 and 2.5 follow a clip, and whether the bill
+matches the quote, are both unproven. The first one is the measurement: tell
+the user that, render it at 480p and short, and look at it with `view_take`
+before committing a lot to the approach.
 
 ---
 
@@ -549,3 +625,6 @@ to throw away motion you already paid for.
    as *no movement*?
 10. Priced with `estimate_render` or a `dry_run`, and said out loud that nothing
     has rendered and nothing has been spent?
+11. Is there footage that already moves the right way? Then it is a reference
+    clip, on the model whose job matches (the table in MOTION FROM FOOTAGE),
+    trimmed to the movement, with a sentence saying what to take from it.

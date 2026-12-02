@@ -172,6 +172,38 @@ Read it rather than guessing.
 
 ---
 
+## A GRADE WITH EXACT SETTINGS IS FFMPEG ON THE FILE, NOT A PASS HERE
+
+`restyle_take` regenerates every frame; it cannot apply a fixed curve. For a
+take that came back too contrasty or glossy with the performance right, the
+grade that was approved (2026-11) is run on the downloaded
+file, where you have a shell:
+
+```
+curves=all='0/0.07 0.25/0.27 0.5/0.5 0.75/0.72 1/0.93',eq=contrast=0.88:saturation=0.92:gamma=1.03,unsharp=5:5:-0.35:5:5:0,noise=alls=5:allf=t
+```
+
+Encode with libx264, preset veryfast, crf 18, the audio copied.
+
+**Never grade across a handoff seam.** When an intro cuts into a shared core,
+grade only the new part so the seam still matches: find the cut with scene
+detection, add `:enable='lt(t,CUT)'` to each filter, and compare a frame
+from the handoff before and after.
+
+**A power-cut hold that came back too bright or too colourful** (the brownout
+in lotgen-light): find the first dark frame by the drop in average luma
+(signalstats YAVG), then grade only from that time on:
+
+```
+lutyuv=y='16+(val-16)*0.6':u='128+(val-128)*0.3':v='128+(val-128)*0.3':enable='gte(t,CUT)',noise=alls=8:allf=t:enable='gte(t,CUT)'
+```
+
+A frame from the hold should be dark grey with faint shapes, not black, with
+no coloured glow. The graded file is outside the lot: to make it the shot's
+take, attach it as a video reference and `import_take` it, at $0.
+
+---
+
 ## WHERE THE RESULT LANDS
 
 Everything above lands as **another take of the same shot**. Use

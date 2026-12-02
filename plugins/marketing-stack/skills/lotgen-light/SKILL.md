@@ -406,6 +406,61 @@ Three consequences worth having:
 
 ---
 
+## TWO LOOKS THAT WERE APPROVED, WORD FOR WORD
+
+Both were approved by one editing team (2026-11), and each is one team on one
+model: check the take when you use one elsewhere.
+
+**The everyday phone look, for UGC.** Lower contrast, saturation at everyday
+level, neither boosted nor washed out. The opening still sets the look, so
+write it there first.
+
+- **Still or opening frame:** *"Ordinary unedited iPhone photo: low contrast,
+  lifted grey shadows, no deep blacks, muted natural everyday colour,
+  slightly soft focus, mild sensor noise, everything in focus front to back,
+  natural skin with pores and fine lines, slightly uneven warm white balance.
+  Not glossy, not sharpened."*
+- **Clip:** *"Ordinary phone video: flat low contrast, lifted grey shadows,
+  no crushed blacks, natural everyday UGC saturation, slightly soft, light
+  grain and compression, everything in focus, natural skin texture."*
+- **An older phone** (asked for as "2010 phone camera", or extra rawness):
+  add slightly blown highlights, visible sensor noise, mild colour fringing,
+  autofocus hunting and rolling-shutter wobble on fast motion.
+- **A real photo attached for texture governs texture only.** Say so: *"for
+  skin and light realism only, not the camera angle"*. A selfie used as the
+  texture reference otherwise turns the shot into a selfie.
+
+**A power cut: the brownout.** Approved on a hallway lights-out clip
+(Seedance 2.5, 720p, 9:16, 6 s). Use it whenever the power goes out in a shot.
+
+- **Every light source goes out at the same instant:** ceiling lights, lamps,
+  small lights in other rooms. No moonlight, no window glow, no light from a
+  doorway, no glowing device. A lamp left glowing in a side room was
+  rejected. If the opening frame shows a lit lamp in another room, name it in
+  the cut line as switching off with the rest, or the model keeps it on.
+- **The hold is not pure black.** Lifted grey blacks, mostly colourless, the
+  walls and door frames barely visible as dull grey shapes, heavy sensor
+  noise. Pure black with only noise was rejected.
+- The phone's exposure ramps for a beat after the cut. The camera stays where
+  it was: no drift toward a doorway, no walking, no zoom.
+- **Hold the dark for 2 seconds.** Seedance 2.5's shortest clip is 4 s, so a
+  lights-on-then-cut shot is 6 s: lit to 4.0 s, cut at 4.0 s, hold to 6.0 s.
+- **The timeline, as written:** *"4.0s: a soft electrical click. The power
+  goes out: [every named light] switch off at the same instant and the hum
+  cuts out. Every light source is off. 4.0 to 6.0s: hold the power-off
+  darkness for the full 2 seconds. Phone night-mode look: lifted grey blacks,
+  not pure black. Very faint dull grey outlines of [the walls, door frames,
+  doors] are barely visible in the grey murk, all colourless and evenly dim.
+  Heavy grainy sensor noise, smeared low-light detail. Handheld drift
+  continues."*
+- **Sound:** household hum, a small click at the cut, the hum stops, then
+  room tone. No music, no stinger.
+- A take with a light still glowing in the hold is re-rendered with that
+  light named. Grading it out loses the look (lotgen-post has the grade for
+  a hold that is only too bright).
+
+---
+
 ## WHEN THE LIGHT COMES BACK WRONG
 
 Name the layer before changing a word. Re-rolling the same prompt against a new

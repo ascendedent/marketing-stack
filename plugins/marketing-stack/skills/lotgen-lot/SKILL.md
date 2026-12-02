@@ -110,8 +110,12 @@ creation like the style: selfie_arm (the front camera on every shot),
 selfie_stick (further out and above, more body and place, a slow sway),
 propped (leaned on a counter, a still frame the person moves to), pov_hands
 (looking down at the operator's own hands, so it refuses anything said to the
-lens and every UGC structure) and car (a vent mount beside the wheel). Leave
-it out for handheld. The response repeats it as `capture_mount`.
+lens and every UGC structure), car (a vent mount beside the wheel) and
+handheld_rear (phone footage from the rear main camera on every shot, the
+subject talking toward a spot just beside the lens). When the brief says
+someone films the person, that is handheld_rear, and no prompt names who is
+filming (lotgen-prompt, trap 5). Leave it out for handheld, which turns a
+line to the lens into a selfie. The response repeats it as `capture_mount`.
 
 **Write the view from the device, never the device.** "A phone leaned against
 something on a counter" put that phone in the foreground of the clip, showing
@@ -161,7 +165,9 @@ attach and render in one call and returns the quote. It defaults to
 Seedance 2.5 on evolink or ARK where the workspace holds that key, refuses
 before creating anything when the provider has no key, and with `dry_run`
 leaves the lot behind priced and unspent. On fal rows cite each reference as
-`@Image1` in the prompt or it is ignored.
+`@Image1` in the prompt or it is ignored. Its reference URLs may be clips (a
+motion reference) and tracks (reference audio) as well as pictures, on
+Seedance (lotgen-refs).
 
 **A UGC lot requires a person.** Pass `creator_image_url` or
 `creator_asset_id`; a prompt saying "a woman in her 30s" renders a different
@@ -244,8 +250,9 @@ with a person and the product in it (`lotgen-refs`).
   were holding is refused.
 - `reorder_scenes` takes `from_order` instead, because a reorder's version is
   the order itself.
-- References: `set_scene_refs` by URL, or `apply_ref_pack` to mount a named
-  set on a shot. `set_start_frame` decides the picture a clip opens on.
+- References: `set_scene_refs` by URL (a picture, a motion clip, or an mp3/wav
+  track as reference audio), or `apply_ref_pack` to mount a named set of
+  pictures on a shot. `set_start_frame` decides the picture a clip opens on.
 - A chained shot renders **after** its source has a finished take. Set
   `continuity_mode` to chain, and expect `render_project` to hold that shot
   back and list it under `waiting` until the source lands.
@@ -261,6 +268,11 @@ with a person and the product in it (`lotgen-refs`).
   is how to ask for a static ad with its headline in the picture.
   `lettering_detected` on the still's asset means the model painted words
   anyway: regenerate before laying copy over them.
+- **Show the person what is rendering.** Right after a render starts, call
+  `show_takes` once with every job id from that batch: it is the card the
+  person watches the takes land in. `wait_for_jobs` and `view_take` are for
+  you and show the person nothing (2026-11-20: a whole session of renders
+  with no card, because `show_takes` was never called).
 - **Batches.** After `render_scene` with `variants` or several `quick_shot`
   calls, wait with one `wait_for_jobs` call rather than `get_job` per take. A
   still shows `status: submitting` with `stage: rendering` for its whole

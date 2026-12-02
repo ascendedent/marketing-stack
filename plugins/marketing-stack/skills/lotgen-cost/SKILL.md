@@ -132,7 +132,15 @@ Three things about the numbers that will otherwise be reported wrongly:
 
 1. **It bills on provider-reported actuals where the provider reports them, and
    on our estimate where it does not.** So a total can be part measured and
-   part estimated. Say which when it matters.
+   part estimated. Say which when it matters. **Check a total by summing
+   each take's billed figure, never its provider-reported one alone:** the
+   spend total is the provider's figure where there is one and our estimate
+   where there is not. A take's cost basis says which: actual; estimated (a
+   figure not in yet); unreconcilable (a provider that never reports one, so
+   the estimate is all there will ever be); unknown (no price held, and not
+   in the total at all). A sum of provider-reported figures falls short of
+   the total by exactly the estimated and unreconcilable takes, and that gap
+   is not missing money.
 2. **An agent is not a member.** An API key's spend belongs to whoever minted
    the key, and there is a separate figure for the part of that person's spend
    that arrived through a door other than the web app. Which KEY spent it is
@@ -214,6 +222,49 @@ differ). Not an upscale: the model renders it again at 1080p.
   waits beside it to be picked.
 - Refused before anything is spent on any other model, and on a shot not at
   480p.
+
+### The content filter switch: `update_lot` with `content_filter_off`
+
+A lot can ask the provider to relax its content filter on every render in
+it: `update_lot` with `content_filter_off: true`, and `false` to put it back.
+Turn it on only when the user asks for it; it changes what the provider will
+let through and what every render costs.
+
+- **Seedance 2.0 and 2.5 on EvoLink only.** EvoLink sends
+  `content_filter: false` and bills the render at **1.1x**. Every other model,
+  including Seedance direct on ARK (its API has no such switch), renders with
+  its provider's normal filtering and costs what it always did.
+- **The quote says where it applies.** A shot's estimate carries
+  `content_filter_off: true` and its `usd` already includes the 10%; a shot
+  without the flag is not affected. `get_project` lists the setting on the lot.
+- **A draft keeps its setting.** `finalize_take` on a draft rendered with the
+  filter off is quoted at 1.1x as well, because EvoLink bills the final with
+  the draft's setting.
+- Renders queued before the change keep what they were quoted.
+- **Undressed scenes are where it pays.** A shower, bath, bed or swimwear
+  scene is the likeliest to be blocked by Seedance's own moderation: one of
+  five takes of a man showering was (2026-11-20). Ask before the first
+  render of one; a blocked take costs a retry and the time.
+- **Not a way round the law or the provider's hard rules.** Illegal and
+  prohibited content is refused whatever the setting. Whether it relaxes
+  EvoLink's check on real people in reference pictures has not been measured.
+
+### Reference clips and tracks on Seedance
+
+A clip on a Seedance shot (a motion reference, lotgen-motion) is billed for
+its own seconds as well as the output's:
+
+- **EvoLink** bills the output plus the LONGER of the clip and the output, to
+  the tenth of a second, at its video-reference rate (Seedance 2.0: about
+  $0.056 / $0.121 / $0.302 a second at 480p / 720p / 1080p; 2.5: about
+  $0.084 / $0.180 / $0.450). A 5 s render from a 3 s clip bills 10 s.
+- **fal and ARK** add the clip's seconds at their with-video rate.
+- **A track** (reference audio) costs nothing extra on any of the three.
+
+Quote with `estimate_render` (`mode: v2v`, `input_video_sec`) or a `dry_run`
+on the shot, which reads the attached clip's measured length. These rates are
+graded against EvoLink's published billing rules, not yet against a paid
+render.
 
 ---
 

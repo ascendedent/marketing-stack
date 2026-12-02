@@ -93,7 +93,7 @@ silent tail.
 voices the person it can see. A shot with no face in it (hands at an outlet,
 a product close-up, an empty room) gives it nobody to voice, and "the person
 off frame says" names nobody, so it invents a speaker: on the 2026-10-19
-board run, the one shot of a woman's hand plugging in a light came back in a
+board run, the one shot of a woman's hand placing the product came back in a
 voice unlike every other shot. Render that shot with its room sound only and
 give its line to the one voice-over (`narration` here, or the Premiere
 panel's voice-over over the whole cut). If it must stay native, the prompt
@@ -104,6 +104,19 @@ Four consequences for the writing:
 
 **On the native path, cut the line to the clip.** The clip is the constraint
 and it will not move.
+
+**On the native path the read is straight through.** One continuous line at
+everyday speed, starting at 0:00: no pauses, no dramatic beats, no trailing
+off, no hold before the key phrase. Write the line with commas and full stops
+only; an ellipsis or a beat cue inside the quotes renders as a gap in the
+speech. The glance, the nod and the hand land on words while the person keeps
+talking (lotgen-casting). "Unhurried" or "steady" in a script is a calm tone,
+not slow speech. Set the clip to the line read straight plus a short
+closed-mouth hold at the end for the cut, never a long clip the model pads
+with silence, and say it in the delivery: *"Talks straight, one continuous
+read, no pauses, no dramatic beats, normal conversational speed."* A pause
+goes in only where the script or the editor asks for one
+(2026-11: lines written with pauses came back with dead air).
 
 **On the mixed path, write the line first and buy a picture long enough to be
 interesting under it.** You are not buying seconds of speech; you are buying

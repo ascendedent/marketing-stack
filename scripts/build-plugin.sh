@@ -5,6 +5,7 @@
 # runs this on every push to main and commits any change. To run it by hand, use a
 # checkout with no stray untracked files, because it copies whatever is there.
 set -eu
+export LC_ALL=C # same file order on every machine, so a rebuild changes nothing
 cd "$(dirname "$0")/.."
 out=plugins/marketing-stack
 rm -rf "$out"

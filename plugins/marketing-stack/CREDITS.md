@@ -26,16 +26,16 @@ the commit linked below. The authors keep all credit and their licences apply.
 | `competitor-profiling` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/competitor-profiling) | [licence](licenses/marketingskills.txt) |
 | `compliance-checker` | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/7dbfd61e0f283ca09c20b3eca3657365e00e991d/compliance-checker) | [licence](licenses/copywriting-skills.txt) |
 | `conversion-tracking` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/conversion-tracking) | [licence](licenses/marketingskills.txt) |
-| `copychief` | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/7dbfd61e0f283ca09c20b3eca3657365e00e991d/copychief) | [licence](licenses/copywriting-skills.txt) |
 | `copy-editing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/copy-editing) | [licence](licenses/marketingskills.txt) |
+| `copychief` | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/7dbfd61e0f283ca09c20b3eca3657365e00e991d/copychief) | [licence](licenses/copywriting-skills.txt) |
 | `copywriting` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/copywriting) | [licence](licenses/marketingskills.txt) |
 | `core-web-vitals` | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills/tree/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/core-web-vitals) | [licence](licenses/web-quality-skills.txt) |
 | `craft` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `cro` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/cro) | [licence](licenses/marketingskills.txt) |
 | `crossref` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `customer-research` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/customer-research) | [licence](licenses/marketingskills.txt) |
-| `directory-submissions` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/directory-submissions) | [licence](licenses/marketingskills.txt) |
 | `direct-response-copy` | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/7dbfd61e0f283ca09c20b3eca3657365e00e991d/direct-response-copy) | [licence](licenses/copywriting-skills.txt) |
+| `directory-submissions` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/directory-submissions) | [licence](licenses/marketingskills.txt) |
 | `doaj` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `emails` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/emails) | [licence](licenses/marketingskills.txt) |
 | `flags-sdk` | [vercel/flags](https://github.com/vercel/flags/tree/f2eaabea299b702cac026c33af3abeb0f7b40f36/skills/flags-sdk) | [licence](licenses/vercel-flags.txt) |
@@ -90,8 +90,8 @@ the commit linked below. The authors keep all credit and their licences apply.
 | `meridian-result-visualization` | [google/meridian](https://github.com/google/meridian/tree/f7cd0a19f59f136bf1839679b0563f8e6c9b8c98/skills/meridian_result_visualization) | [licence](licenses/meridian.txt) |
 | `meridian-scenario-planner` | [google/meridian](https://github.com/google/meridian/tree/f7cd0a19f59f136bf1839679b0563f8e6c9b8c98/skills/meridian_scenario_planner) | [licence](licenses/meridian.txt) |
 | `offers` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/offers) | [licence](licenses/marketingskills.txt) |
-| `openalex` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `open-library` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
+| `openalex` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `popups` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/popups) | [licence](licenses/marketingskills.txt) |
 | `pricing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/pricing) | [licence](licenses/marketingskills.txt) |
 | `product-marketing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/96798cf38736ecdba015a1d2b0521b0c8f8f41dd/skills/product-marketing) | [licence](licenses/marketingskills.txt) |

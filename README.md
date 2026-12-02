@@ -130,8 +130,9 @@ Skills are grouped by function in [`skills/`](skills/). `.claude/skills/` is a f
 | [Analytics](skills/analytics/) | `analytics` `attribution` `conversion-tracking` and the [`google-data`](google-data/) connector |
 | [Measurement](skills/measurement/) | `meridian-*` `*causalpy*` `causal-detective` `running-placebo-analysis` `marketing-geo-experiments` and the [`measurement`](measurement/) environments |
 | [Web build](skills/web-build/) | `core-web-vitals` `vercel-react-best-practices` `web-design-guidelines` `frontend-design` `flags-sdk` `vercel-flags` `gsap-*` plus the `impeccable` plugin |
+| [Design](skills/design/) | `canvas-design` `brand-guidelines` `theme-factory` `algorithmic-art` `art-direction` `creative-direction` `ads-creative-development` `brand-identity` `design-system` `logo-design` for static ad graphics, brand systems, creative direction and generative visuals |
 | Social | [`social-analyst`](social-analyst/) |
-| [Video](skills/video/) | [`build-reel`](build-reel/), `reel-team`, `craft`, the `descript` plugin, and `lotgen-*` |
+| [Video](skills/video/) | [`build-reel`](build-reel/), `reel-team`, `craft`, `hyperframes` `hyperframes-cli` (HTML to video), `motion-design`, `animation-principles` `motion-art-direction` `logo-animation` `beat-sync-editing` `shot-composition` `color-motion` `motion-background`, the `descript` plugin, and `lotgen-*`. Set `HYPERFRAMES_NO_TELEMETRY=1` and skip the HyperFrames usage note and HeyGen sign-in. |
 
 The `lotgen-*` skills drive [LOTGEN](https://lotgen.ai), a hosted video service, and need a LOTGEN account. The app isn't part of this repo.
 
@@ -156,6 +157,10 @@ The `lotgen-*` skills drive [LOTGEN](https://lotgen.ai), a hosted video service,
 | `vendor/ponytail` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT |
 | `vendor/lotgen-skills` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills) | See repo |
 | `vendor/descript` | [descriptinc/descript-mcp](https://github.com/descriptinc/descript-mcp) | Apache-2.0 |
+| `vendor/hyperframes` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 |
+| `vendor/lottiefiles-motion-design` | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | MIT |
+| `vendor/iart-motion-design-skills` | [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills) | MIT |
+| `vendor/rampstack-skills` | [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) | MIT |
 
 ## Licence
 

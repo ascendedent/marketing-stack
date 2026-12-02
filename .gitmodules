@@ -66,3 +66,15 @@
 	path = vendor/lotgen-skills
 	url = https://github.com/ascendedent/lotgen-skills.git
 	shallow = true
+[submodule "vendor/hyperframes"]
+	path = vendor/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "vendor/rampstack-skills"]
+	path = vendor/rampstack-skills
+	url = https://github.com/rampstackco/claude-skills.git
+[submodule "vendor/iart-motion-design-skills"]
+	path = vendor/iart-motion-design-skills
+	url = https://github.com/iart-ai/motion-design-skills.git
+[submodule "vendor/lottiefiles-motion-design"]
+	path = vendor/lottiefiles-motion-design
+	url = https://github.com/LottieFiles/motion-design-skill.git

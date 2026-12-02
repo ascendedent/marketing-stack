@@ -6,7 +6,8 @@ description: >
   the preset shot lists. Use when the user says "use this image as a reference", "start
   the shot on this frame", "make it all look the same", "match this style", "the shots
   do not look like one film", "use our photo of the product", "the room keeps changing",
-  "make a location map", or asks why a look they set had no effect. Everything here is free and none of it edits a prompt.
+  "make a location map", "copy the motion from this clip", "use this voice / song as a
+  reference", or asks why a look they set had no effect. Everything here is free and none of it edits a prompt.
 ---
 
 # References and looks
@@ -38,6 +39,8 @@ ours.
 | you want | call |
 |--|--|
 | this shot should look like this picture | `set_scene_refs`, or a pack |
+| this shot should **move like** this clip | `set_scene_refs` with the clip (a motion reference) |
+| this shot should **sound like / follow** this track | `set_scene_refs` with an mp3 or wav (reference audio) |
 | this clip should **begin** on this picture | `set_start_frame` |
 | the same set of references on many shots | `create_ref_pack` then `apply_ref_pack` |
 | the whole lot to read as one film | `set_lot_look` |
@@ -62,16 +65,92 @@ Four things to know before using it:
    opening frame alone.
 4. **Only a clip has one.** A still is one picture and a spoken line has none,
    so the call has no meaning on either.
-5. **An opening frame and a pack on one shot: the frame wins.** The shot
-   renders image-to-video from the frame, and the references are not sent;
-   the quote names that as a `refs` incompatibility. So do not mount a pack
-   on a shot that opens on a frame, and put what the pack was for (the face,
-   the product, the room) into the frame instead. Before 2026-10-13 some
-   routes went the other way: a Seedance 2.5 shot with both was sent to
-   reference-to-video and the frame was lost.
+5. **An opening frame and a pack on one shot depends on the model.** On
+   Seedance (2.0, 2.5, 2.5 Flash; ARK, EvoLink, fal) the two travel
+   together: see the next section. On every other model with one picture
+   slot the frame wins: the shot renders image-to-video from the frame, the
+   references are not sent, and the quote says "opening frame replaces
+   references". There, put what the pack was for (the face, the product,
+   the room) into the frame instead.
 
 `clear_start_frame` takes it off, and the shot goes back to rendering from its
 prompt — or from its continuity chain, if it has one.
+
+---
+
+## SEEDANCE'S TAGS: EVERY REFERENCE GETS A NAME AND A JOB
+
+Seedance reads its references by tag, in the order they are sent: `@Image1`,
+`@Image2`, `@Video1`, `@Audio1`. ByteDance's own prompt guide asks for each
+one to be identified "by its upload order and intended purpose", and names
+the bare "reference `@Image1`" with no stated job as the mistake. So a
+reference is a sentence: which picture, what it is, what to take from it.
+
+**LOTGEN writes those sentences for a pack on Seedance.** The legend it
+appends there is one tagged line a picture, in send order:
+
+```
+@Image1 is the first frame of the clip, exactly as shown: ...
+@Image2 is the person: take the face, hair and build from it.
+@Image3 is the product map, numbered views of the one product: take the
+        product's structure, material and colour from it.
+@Image4 is the location map, numbered angles of the one room: take the
+        room's layout, architecture and light from it.
+```
+
+followed by the map sentences as before (which angle, which state). Only a
+picture with a role gets a real job; an untagged one is "a reference
+picture", so tag the library. On other models the legend stays the numbered
+line ("References, in order: 1. ...").
+
+**An opening frame AND the maps, on one Seedance shot.** `set_start_frame`
+plus a pack no longer costs the pack there. The frame is sent as the first
+reference and tagged the first frame; the person, the product map and the
+location map ride behind it. That is ByteDance's documented second way to
+set a first frame ("the role can also be set as a reference image, with the
+specific images designated in the prompt as the first and last frames").
+What to know before relying on it:
+
+- **It is a close redraw, not the pixels.** Measured 2026-11-26 on Dogfood,
+  one take each: a start frame plus a pack through LOTGEN on Seedance 2.5 at
+  720p on EvoLink (a character sheet, a product map and a location map
+  together), on 2.5 Flash and 2.0 Fast at 720p and 2.5 at 1080p on the ARK
+  key, and on fal's 2.0 Fast (a product map and a location map). Every clip
+  opened on the same subject, set, framing and props as the still, and
+  showed the product's back and lid correctly although the still showed only
+  its front, so those came from the map. Small differences in background
+  items; the take's opening-frame check reads "not held" on these shots,
+  which means redrawn, not failed. The quote says "opening frame sent as a
+  tagged reference".
+- **The shape is the shot's, not the picture's.** A frame sent this way does
+  not lock the aspect, so set the shot's own aspect.
+- **For the exact picture as frame one, take the references off the shot.**
+  Frame alone is image-to-video and pixel-exact; everything the shot needs
+  must then already be in the still.
+- **Exact frames stay exact where it matters:** a shot chained from the one
+  before it, and a first-and-last-frame shot (`set_end_frame`, with
+  `continuity_mode: native_flf`), still send their frames as frames and no pack.
+- Check it the cheap way: `view_take` with `at_sec: 0` beside the still.
+
+**Writing your own tags.** You can name any reference yourself in the shot's
+prompt, in LOTGEN's send order: the opening frame first when there is one,
+then a cast person, the product map, packshots, the location map, the rest
+oldest first; pictures attached with `set_scene_refs` come after the pack.
+Say what each supplies and nothing more (*"`@Image3` is the product's back:
+take structure, material and colour only"*), and bind every picture to its
+subject one by one; "`@Image1` to `@Image4` are the four views" never says
+which is which.
+
+**A map is a sheet, and each panel still needs naming.** ByteDance's guide
+prefers separate images for separate views and warns against leaving the
+mapping to labels inside a picture. Measured 2026-11-26 (2.5 Flash, two
+takes each, a product whose front, back and lid differ): one four-panel
+sheet whose panels were each named in the prompt (*"panel 2 is its back"*)
+and the same four views as separate tagged images BOTH held the front, the
+back and the lid in every take. So keep the maps, and always say in words
+which panel the shot shows (`product_angle`, `location_angle`, and the view
+in the prompt). The numbers printed on a sheet are for you; the model is
+told by the sentence.
 
 ---
 
@@ -113,7 +192,7 @@ the extra product angles are already in set still one.
 (lotgen-map) and a reference of the set, no opening frame. An opening frame
 fixes the composition of the first setup and, on most routes, drops the
 pack, so a clip of eight setups would be eight setups improvised from one
-picture with the sheet left behind. On the BUL run (2026-10-27, Seedance 2.5
+picture with the sheet left behind. On one product ad run (2026-10-27, Seedance 2.5
 in Higgsfield, Seedream 5.0 Pro sheets) the performance scenes ran this
 way, and the sheet's anchors held the daughter's face and wardrobe across
 about forty shots; a supplied frame was used only where a shot needed one
@@ -156,8 +235,11 @@ let a shot say which view it is.
    person and the product map, and the legend calls it "location map:
    numbered angles".
 5. Name each shot's panel with `update_scene`: `location_angle: 4`,
-   `lighting_state: "lights off"`. The prompt then ends "The room is angle 4
-   of the location map, lights off." Read it in the dry run's
+   `lighting_state: "lights off"`, and write the view in the prompt (where
+   the camera is, what it faces, what is behind the subject). The prompt
+   then says the map is the layout to build the room from, never a picture
+   to put behind the person, and "The closest panel to this shot's view is
+   angle 4 of the location map, lights off". Read it in the dry run's
    `composed_prompt`.
 
 The sentence is only written while the map is among the pictures sent. A
@@ -167,6 +249,41 @@ product and the map, then animate the still. That replaces carrying set
 still one into every later still, and keeps the room when the shots are
 made in any order. A model's reference cap counts the map: Nano Banana takes
 three, which is exactly person, product map and room.
+
+---
+
+## MOTION AND SOUND: A CLIP OR A TRACK AS THE REFERENCE
+
+`set_scene_refs` (or `import_from_drive` into a shot) also takes a
+**clip** and a **track**. Both change which model can render the shot, so
+quote before you render.
+
+- **A clip is a motion reference.** The shot goes video-to-video from it:
+  Seedance 2.0 and 2.5 (EvoLink, fal, ARK) follow its motion and camera
+  alongside your pictures; Kling 3.0 Motion Control and Wan Animate move the
+  person in your picture with the clip's performance; Wan Animate Replace
+  swaps the person in the clip for yours. One clip per shot. Seedance takes
+  2 to 15 s (2.0) or 2 to 30 s (2.5). **The clip's seconds cost money on
+  Seedance**: EvoLink bills the output plus the longer of the clip and the
+  output, at a cheaper per-second rate; fal and ARK add the clip's seconds at
+  their with-video rate. On ARK a clip of a real person is refused unless
+  Seedance made it in the last 30 days.
+- **A track is reference audio**: a voice, a song or a sound the clip should
+  follow. mp3 or wav, at most 15 MB. **Only Seedance 2.0 and 2.5 take it**
+  (EvoLink, fal, ARK), and it costs nothing extra. 2.0 takes up to 3 tracks of
+  2 to 15 s, 15 s in all, and only beside a reference picture or clip; 2.5
+  takes up to 10 of 2 to 30 s, 30 s in all, and alone is fine.
+- **Refused, never dropped.** A shot with a track on any other model, a 2.0
+  shot with a track and no picture, or a track out of its window is refused
+  by name at the quote, before anything is spent. Detach the track or move
+  the shot to Seedance.
+- **Name them in the prompt** the way the model reads them, on every
+  Seedance route: `@Image1`, `@Video1`, `@Audio1`, each with what it is for
+  (*"`@Audio1` supplies the rhythm of the music"*, *"`@Video1` supplies the
+  camera move only; take no person or room from it"*).
+- A track or a clip routes the shot to the reference route, so an opening
+  frame on the same shot goes along as the first reference picture instead
+  of pinning frame one.
 
 ---
 

@@ -4,8 +4,8 @@ description: >
   Anything spoken in LOTGEN — choosing a voice, putting narration over a silent clip,
   making a face say something, and voicing a whole explainer. Use when the user says
   "add a voiceover", "make her say this", "narrate it", "which voices do we have",
-  "dub this", "lip sync", "read the script over the b-roll", or asks why a spoken shot
-  was refused. Two of these passes are free ffmpeg and one is priced by the length of
+  "dub this", "lip sync", "read the script over the b-roll", "use this voice / song as a
+  reference", "make it move to this track", or asks why a spoken shot was refused. Two of these passes are free ffmpeg and one is priced by the length of
   the AUDIO rather than the clip; knowing which is the whole skill.
 ---
 
@@ -123,6 +123,37 @@ shot the time or move the cut, before spending on it.
 
 ---
 
+## ONE PERSON, ONE VOICE, ONE ACCENT
+
+A clip model that makes its own sound (Seedance with `with_audio`) invents a
+new voice on every clip. Across a twelve-row family ad (2026-11-18 to 20) the
+grandmother sounded different in every row. A voice changer was then run over
+the approved clips to even them out, and it flattened the light
+Mexican-American accent her persona called for. The person asked for the
+original reads back, and the cut ended up with two voices for one woman.
+
+- **Lock the voice before the second clip renders**, not after the tenth.
+  Audition it against the persona (age, region, accent, texture), with the
+  accent audible in the audition line itself.
+- **The accent lives in the read.** Write it into every clip's voice line in
+  the same words (*"a warm, slightly husky voice with a light
+  Mexican-American accent"*). A changer over a finished clip is a gamble on
+  the accent: listen to the result for accent, not only for timbre, and never
+  use one to add an accent the read did not have.
+- **For the same voice on every clip, word for word**, render the pictures
+  silent and voice them from one workspace voice that already has the accent
+  (`list_voices`, then the free mix or `lipsync_take` above). That is the only
+  path where the voice cannot drift.
+- **Staying on Seedance's own sound**, attach the locked audition as
+  reference audio on every row (above) and say *"she speaks in the voice of
+  the audio reference"*. Whether that holds an accent from clip to clip has
+  not been measured (2026-11-20); say so, and compare the first two clips by
+  ear before rendering the rest.
+- **A second character keeps their own voice**, chosen the same way. One
+  changer pass over a two-person clip turns both of them into one voice.
+
+---
+
 ## VOICES: CHECK THE WORKSPACE HAS ANY
 
 `list_voices` groups by whose they are — the customer's own cloned voices,
@@ -133,6 +164,37 @@ is seeing the shipped list only, that workspace has **never synced** and the
 customer's own voices are not in what you just read. Call `refresh_voices`,
 then ask again. Choosing a voice from an unsynced list means telling a
 customer they do not have the voice they cloned last week.
+
+---
+
+## WHICH SPEECH MODEL
+
+A spoken shot runs on Eleven v3 (`model: "eleven_v3"`) unless you set the shot's `model`.
+`list_provider_models` (provider `eleven`) lists the rest, and one row's
+`pricing_note` says it is **the newest speech model**: today that is
+Eleven v4 (ElevenLabs, 2026-09-28).
+
+- **A person on camera, or any read a listener called robotic: set
+  `model: "eleven_v4"`** with `update_scene` before rendering the line.
+  ElevenLabs calls it a net upgrade on v3 in almost every case and its most
+  faithful to a cloned voice.
+- **It costs what v3 costs**, one credit a character; v4 Turbo
+  (`model: "eleven_v4_turbo"`) is half. Both are published rates, **not measured here yet**: read the first
+  line's actual cost against its quote.
+- **No `style` and no `speed` on v4.** ElevenLabs removed both controls, so
+  they are not sent; `stability` and `similarity` still are. Pace a v4 read
+  with punctuation and tags, not a number.
+- **Audio tags work**, in square brackets, as on v3 (`[whispering]`,
+  `[sigh]`, `[soft chuckle]`). ElevenLabs says the model does not always
+  follow them, so listen.
+- **A voice made with Voice Design may sound worse on v4** than on v3
+  (ElevenLabs' own note). Audition a designed voice on both before a job;
+  a cloned voice is where v4 is strongest.
+- **Speaking another language, v4 drops the voice's own accent** and speaks
+  the target language natively. That is deliberate on their side. An accent
+  the persona needs must already be in the voice and the line's language.
+- The default stays v3 because the caption timing and the faceless voice
+  settings were measured on it. Word timing on v4 is unmeasured.
 
 ---
 
@@ -183,6 +245,43 @@ Read the refusal. Every one of them names the gap.
 
 ---
 
+## A TRACK THE CLIP SHOULD FOLLOW: REFERENCE AUDIO ON SEEDANCE
+
+A third way, and it is not a voice pass at all: an mp3 or wav attached to the
+shot as **reference audio**, which Seedance 2.0 and 2.5 render the clip from.
+A voice to speak in, a song to move to, a sound to sync with.
+
+- **Only Seedance 2.0 and 2.5 take it** (EvoLink, fal, ARK direct), at no
+  extra charge. Any other model refuses the render by name rather than
+  ignoring the track.
+- **Attach it like any reference**: `set_scene_refs` with the file's URL,
+  `import_from_drive` into the shot, or the editor's reference strip. At most
+  15 MB (12 MB through the editor's upload).
+- **2.0** takes up to 3 tracks of 2 to 15 s, 15 s in all, and only beside a
+  reference picture or clip. **2.5** takes up to 10 of 2 to 30 s, 30 s in
+  all, and a track alone is fine.
+- **Turn `with_audio` on** if the clip should come back with sound, and say
+  in the prompt what the track is for (*"she speaks in the voice of the audio
+  reference"*, *"the cuts land on the beats of the music in the audio
+  reference"*; on fal cite it as `@Audio1`).
+- **It guides, it does not paste.** The model generates the clip and its sound
+  under the track's influence; whether the output carries the track itself,
+  word for word, has not been measured (2026-11-18). When the exact recording
+  has to be heard, render silent and use the free mix (`narrate_take`) or
+  `lipsync_take` as above.
+- A track is not a voice-change source or a music bed. Those arrive through
+  their own doors and are never sent to the model as reference audio.
+
+---
+
+## A SONG IS NOT A BED
+
+When the song IS the content (a jingle, a music video, a product song),
+that is `lotgen-song`: Suno, through EvoLink. Music under a voice, an ad or
+an explainer stays here, on ElevenLabs; never send a bed to Suno.
+
+---
+
 ## MUSIC, EFFECTS, AND A CLEAN VOICE
 
 The same ElevenLabs key makes more than speech.
@@ -215,3 +314,6 @@ The same ElevenLabs key makes more than speech.
    On a voice-over, does each shot's range cover its words, and nothing more?
 4. For an explainer: did `voice_explainer` name any skipped beats?
 5. Did you re-run `mix_explainer` after the last take landed?
+6. A person who speaks in more than one clip: one voice locked before the
+   second clip, with its accent written into every read, and nothing
+   re-voiced afterwards that the accent was not checked on?

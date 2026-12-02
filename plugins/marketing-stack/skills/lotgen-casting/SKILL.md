@@ -278,6 +278,13 @@ Consequences you can act on:
   jewellery, watches or glasses in a shot prompt.
 - **Wardrobe is where texture goes.** "Oatmeal" and "ribbed" and "oversized"
   are things a camera records. "Chic" and "elevated" are not.
+- **A sheet's outfit follows the person into scenes it does not belong in.**
+  A reference carries its clothes as surely as its face: a character sheet in
+  a white T-shirt and jeans put the jeans on him in a shower (2026-11-20).
+  When a scene changes what they wear, write that scene's wardrobe into the
+  shot as things a camera records (*"bare legs and bare feet, wet skin"*,
+  *"a grey towel around the waist"*), or make the scene outfit an edit of the
+  approved sheet with only the clothes changed (lotgen-map).
 
 **Rewrite 5 — the negation in the wardrobe**
 
@@ -335,8 +342,9 @@ anchors above the mouth.
 **On a clip, expression is one channel of a performance.** A face that changes
 once on a body that never moves still reads as a mannequin, and a model handed
 an expression with no gaze and no hands holds the eyes on the lens: the stare.
-Write the clip's performance as beats: where the eyes go and when (away on the
-pauses, back on the word that matters), what each hand does, one change of
+Write the clip's performance as beats: where the eyes go and when (away on one
+word, back on the word that matters, the line never stopping: a beat is an
+action timed to a word, not a gap in the speech), what each hand does, one change of
 body (a lean, a shrug, a shift of weight), and one small unguarded moment. On a
 plate or an opening still, pose the frame mid-action: eyes caught mid-glance,
 mouth just open on a word, a hand mid-gesture, so the clip does not open on a
@@ -349,7 +357,7 @@ fixes for a stare.
 plate holds one expression; a character map (lotgen-map) adds a row of four
 head-and-shoulders close-ups under the turnaround, and those four should be
 the faces this person makes in THIS ad. Read the script's beats first and
-cast the row from them: the daughter in the BUL ad (2026-10-27, Seedream 5.0
+cast the row from them: the daughter in one product ad (2026-10-27, Seedream 5.0
 Pro sheets, Seedance 2.5) had a squinting smirk, a deadpan stare, an
 eye-roll and a big laugh, which was the whole comic range of the ad cast
 before a single shot; her mother's row held a palms-up shrug because her end
@@ -438,7 +446,7 @@ workspace's. One face for several client brands is cast once under each.
 
 **Where the plate is made decides where the person can render.** Seedance 2.5
 on the direct ARK key refuses a face it did not make. When the lot's person
-shots will run there, compose the plate on `seedream` (Seedream 5.0, the same
+shots will run there, compose the plate on `seedream` (Seedream 5.5 by default, on the same
 ARK key) from text alone, and never edit, upscale or crop it afterwards.
 "Text alone" means no reference picture at all, not even the product's: a
 Seedream still of a person made with a product pack was refused by ARK as an
@@ -504,6 +512,33 @@ blaming the description.
 
 ---
 
+## A PERSON IN MORE THAN ONE SHOT
+
+On a twelve-row family ad (2026-11-18 to 20), the grandmother started out
+Mexican-American and was Asian a few rows later. Nothing in the model changed.
+Her character sheet was made in another tool, the lot moved to LOTGEN when
+that tool ran out of credits, and from then on every re-roll and every edited
+still was drawn from words alone. Each one was a new woman. Two rows were
+approved with the wrong face before anyone caught it.
+
+- **The character map comes before the first frame**, not when the face starts
+  to slip. Anyone who appears in two shots or more gets one (lotgen-map).
+- **A person made somewhere else comes in first.** A sheet from another tool,
+  or a photo the person sends, goes on Assets > References and becomes the
+  creator with `cast_creator` before any shot is drawn (lotgen-assets). A face
+  that exists only in another tool's chat is not a reference here.
+- **The reference rides on every picture of that person**: each opening
+  still, each re-roll, each `edit_still`, each clip. A frame redone "to fix
+  the light" without the face reference is a recast.
+- **Look before you show.** Put each new frame beside the reference and check
+  the face, the heritage and the age. Then say what you checked when you show
+  it. Finding a different woman is your job, not the reviewer's.
+- **One person, one reference.** When a better photo arrives mid-lot, every
+  earlier approved row has the old face. Say so, and name which rows need
+  redoing before the cut.
+
+---
+
 ## FIXING ONE DRIFTED FRAME WITHOUT RE-RENDERING
 
 A single bad face in an otherwise good roll is not a re-plan.
@@ -514,7 +549,7 @@ A single bad face in an otherwise good roll is not a re-plan.
   written the way you would say it to a retoucher: *"replace the face with the
   attached reference, keep the lighting and the hair"*. The shot's own
   references are carried in after the source, so a face already mounted on that
-  shot is available to swap in — on the **firered** and **kontext_multi** tiers.
+  shot is available to swap in — on the **qwen** and **kontext_multi** tiers.
   **kontext_max** takes the source alone and ignores references, so a face swap
   asked for on that tier has nothing to swap in.
 - Either way, price it before you spend: `estimate_render`, or `dry_run`.
@@ -552,5 +587,8 @@ A single bad face in an otherwise good roll is not a re-plan.
 11. Does the lens, aperture or lighting you chose remove the information the
     likeness needs, and have the capture style's overrides been read rather
     than assumed?
-12. Said out loud: nothing on this page has rendered and nothing has been
+12. Anyone in two shots or more: a character map made before the first
+    frame, its reference on every still, re-roll, edit and clip, and every
+    frame checked against it before it was shown?
+13. Said out loud: nothing on this page has rendered and nothing has been
     spent?

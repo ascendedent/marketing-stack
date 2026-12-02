@@ -109,9 +109,11 @@ them.
 
 ## FINDING OLD WORK
 
-`search_takes` searches prompts, notes, models and lot names, and **understands
+`search_takes` searches prompts, notes, shot titles, take labels, models and lot
+names. Every word must match somewhere, in any order, and it **understands
 "last Tuesday" and "yesterday"** — so pass the user's own phrasing rather than
-converting it to a date first.
+converting it to a date first. To make a take easy to find again, put plain tag
+words in the shot's notes (`update_scene`) or name the take with `label_take`.
 
 ---
 

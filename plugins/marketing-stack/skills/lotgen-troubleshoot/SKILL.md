@@ -63,8 +63,24 @@ Start at the top. Every check in the third column is free.
 | "it is still queued" | it is queued, or it is chained and waiting | `get_job`, then `get_brief` | wait, or release the shot it waits on |
 | "nothing rendered at all" | no key for that provider, or a stored key that last failed | `list_providers` | fix the key, or pick a provider the workspace has one for |
 | "I asked for 7s and got 8" | the model makes fixed durations | `get_brief` | nothing is broken — or change the model |
+| a mouth that should stay closed opens on every take | a sound the face makes (breath, sigh, hum) in the prompt, with sound on | the shot's sound line | take the face sound out and put it in the edit (lotgen-prompt, the seven traps) |
+| the location map closes a space that is open (a tub-shower walled in on four sides) or moves a fixture | the map had no layout; the model placed walls and fixtures | the plan's `advice` and the sheet's prompt | re-plan with `layout`: which walls, which side is open, each fixture's mount and height (lotgen-map) |
+| the person stands in front of a flat photo of the room, or a fixture appears twice | the model copied a map panel as the backdrop: no panel named, no view in words, a fixture placed by frame position | the shot's `location_angle` and its prompt | set `location_angle` to the closest panel, write where the camera is, what it faces and what is behind the subject, place fixtures by mount (lotgen-prompt, the seven traps) |
+| a fixture floats or moves (a shower head on the ceiling) | the shot named the fixture but not its mount | the shot's prompt | say where it is mounted, as the map's layout does; from the fixture's own position, leave it out of frame (lotgen-prompt, the seven traps) |
+| a phone or camera appears in the frame | the prompt named the device as how it was filmed ("filmed on a phone") | the first line of the prompt | describe the look instead; for a selfie or propped style, say where the phone is held and that it is behind the camera |
+| a UGC shot comes back as an over-the-shoulder ad, the filmer's hand and phone in front | the prompt or the opening still named who was filming | the shot prompt and its opening frame | never say who is filming; write phone footage and how it moves, `capture_mount` handheld_rear on a mobile lot (lotgen-prompt, trap 5) |
+| the same person has a different face, or a different heritage, from row to row | a still or re-roll made without the face reference, or a person first made in another tool | the shot's refs and the still's own job | one character map, its reference on every still and clip; check each frame against it before showing (lotgen-casting) |
+| the accent comes and goes, or vanishes after a voice change | a voice changer copies the source read's accent | which clips went through a changer | lock one voice with the accent before the second clip; ask for the accent in the read (lotgen-voice) |
+| the person wears the reference's clothes in a scene they should not (jeans in a shower) | the character sheet's outfit carried over | the reference and the shot's wardrobe | state the scene's wardrobe in the shot, or use an outfit edit of the sheet (lotgen-casting) |
+| "blocked by content moderation" on a shower, bath or bed scene | the provider's own moderation | `get_job` | on EvoLink Seedance 2.0/2.5, ask, then `update_lot` with `content_filter_off` (lotgen-cost); on any other model, dress the scene (a towel, steam, a frame that stops at the shoulders) |
+| a multi-setup clip wrong in a different setup each take | every setup must land in one take | the shot's setups | split the proof and the person-plus-product setups into their own shots (lotgen-prompt) |
+| "takes a reference video of 2 to 15 seconds" (or 30) | a motion clip outside Seedance's window | the refusal names the clip's length | trim it before attaching, or use 2.5 for up to 30 s |
+| a Seedance shot with a clip came back not following the movement | the prompt never said what to take from the clip, or the clip carried identity the pictures should | the shot's prompt | say what to follow as a destination, cite `@Video1` on fal, keep who and where on the pictures (lotgen-motion) |
+| a motion clip on ARK refused for a real person | ARK takes only faces Seedance made in the last 30 days | `get_job` | the same shot on EvoLink or fal |
+| "does not take reference audio" / "only beside a reference picture or clip" | a track (`set_scene_refs` mp3/wav) on a shot whose model is not Seedance 2.0/2.5, or a 2.0 shot with nothing visual beside it | the quote's refusal names which | move the shot to Seedance 2.0/2.5, add a picture or clip (2.0), use 2.5, or detach the track (`lotgen-refs`) |
 | "the look did nothing" | an id the vocabulary does not know | `cinema_vocabulary` | set it again with a real id |
 | "may contain real person" on a Seedance job | ARK refuses a face it did not make on this key, AND a Seedream still of a person made with any reference picture (a product pack included), even on the same key, unedited; nothing was charged and a retry fails the same | `get_job` (provider `seedance`), then the opening frame's own take: did it have a `ref_pack_id`? | render the shot on EvoLink's `seedance-2.5`, or Kling 4.0 with the person and product as references, or keep the person ARK-made from words alone end to end (`lotgen-models`) |
+| a Seedance render on EvoLink refused for content that is legal and the user stands behind | the provider's default content filter | `get_job`: provider `evolink`, a content or moderation refusal | ask the user, then `update_lot` with `content_filter_off: true` and render again: Seedance 2.0/2.5 on EvoLink only, at 1.1x (`lotgen-cost`). ARK has no such switch |
 | "her face is a different person" | no anchors on the persona, or the references never reached the model | `estimate_render` with `refs` | anchors, or a model that takes references |
 | "the edit came back cut" | the tier's window is shorter than the clip | `list_video_edit_tiers` | a row with a longer window |
 | "the export is missing a shot" | that shot has no delivered take | `get_brief` | render it before exporting |
@@ -73,14 +89,17 @@ Start at the top. Every check in the third column is free.
 | "the upload link failed" / `CONNECT tunnel failed, response 403` | the sandbox's network policy blocks the API host; the request never left the sandbox | nothing on LOTGEN's side to check | in a claude.ai org, an admin adds `api.lotgen.ai` to the code-execution allowlist (Organization settings > Capabilities); until then the person drops the file on Assets > References, then `list_references` (`lotgen-assets`) |
 | "I cannot open the link to see it" | the signed URL is on the storage host, outside your sandbox | `view_take` | look at the picture in the result; give the URL to the person |
 | "which take are we even talking about" | four takes, one title | `search_takes`, `list_jobs` | `label_take` so it survives the conversation |
-| "the glow is a hot dot behind the sensor" | the words left the light source unnamed, so the lens-like part became it | `get_brief`: does the prompt name the shell as what glows? | name the shell as the light, the sensor as a capped lens (lotgen-product, failures table) |
+| "the glow is a hot dot behind a lens-like part" | the words left the light source unnamed, so the lens-like part became it | `get_brief`: does the prompt name the body as what glows? | name the body as the light, the lens-like part as a capped lens (lotgen-product, failures table) |
 | "a beam, a lamp or a second light appeared" | a directional word described a beam | read the prompt for "toward", "down", "casts" | "a soft, even glow in every direction", no direction words |
-| "it grew a cord" | "plugged into an outlet" describes a cable | read the prompt for "plugged" | "flush on the cover plate, self-contained, nothing hanging from it" |
-| "two sets of prongs" / a part doubled | an unstated count is invented | is the count in the locked block? | state it: "a single pair of flat prongs" |
-| "every room mounted it differently" | no mounting rule | is one mounting sentence in every prompt? | one rule for every room: wall, spot, which way up, which socket |
+| "it grew a cord" | "plugged in" describes a cable | read the prompt for "plugged" | "self-contained, flush against the wall, nothing hanging from it" |
+| a part doubled | an unstated count is invented | is the count in the locked block? | state the count of every part: "exactly one ..." |
+| "every room mounted it differently" | no mounting rule | is one mounting sentence in every prompt? | one rule for every room: wall, spot, which way up |
 | "she holds it like a TV remote" | no grip | is the grip in the prompt? | the grip in full, its size against the palm, the product map's in-hand panel |
 | "I asked for four and got one" / "there are several lights" | a model cannot count | read the number in the prompt | describe the layout ("two rows of four"); "exactly one, the only light in the room" |
 | "it is the size of a cereal box" / "it floats" | no units and nothing it rests on | is there a size in cm and a hand? | "12 × 18 × 5 cm, her hand nearly covers one", and what it rests on |
+| "it came back thick and bulky" (a slim handheld) | "slim" and "small" carry no scale | is there a length and a thickness in cm? | cm, an everyday object and the hand (lotgen-product); never a weapon as the comparison |
+| "she looks pasted in" / "she floats above the floor" | nothing ties her to the room | read the prompt for the feet | a concrete paragraph: where the feet meet the floor, the contact shadow under them and its direction, the floor pattern running unbroken under and past them. "Make her grounded" does nothing |
+| "the product's back is wrong" / "the room changed" on a shot that opens on a still | on most models an opening frame is sent alone, so no map went; on Seedance before 2026-11-26 the same | the quote: "opening frame replaces references" | render it on Seedance, where the frame is tagged the first frame and the maps ride along (lotgen-refs); or put the maps into the still and add an end still for what it does not show |
 | "it looks like a different product" after a re-roll | the product block was shortened or paraphrased | diff this prompt's block against the last good one | paste the full block back, word for word |
 | "I took it out of the prompt and it is still there" | a reference outweighs the text | `get_brief`: which references are on the shot | drop the reference, or keep the object off screen and only its effect in frame |
 | "there is music" / "she talks" on Seedance | it scores and voices by default | read the sound line | the closed sound list and "her lips stay closed throughout" (lotgen-prompt); `isolate_voice` if it scores anyway |
@@ -235,6 +254,36 @@ later.
 The value wanted is the **shot's** `updated_at`, not the job's — a job
 timestamp a millisecond off the scene is refused as stale. `get_brief` prints
 the right one per shot. **lotgen-workspace** covers the rest of the family.
+
+---
+
+## THE PROMPT THAT WAS BLOCKED
+
+A provider's filter refused the prompt. Treat it as a debugging problem, one
+change at a time. The triggers seen (2026-11), most
+common first:
+
+1. **A real brand name spelled out again and again,** worst beside "must
+   exactly match" or "reproduced precisely". Let the reference carry the
+   logo; say the name once or not at all.
+2. **Covert-sounding words stacked together:** "hidden", "unseen",
+   "no signal at all", in a bedroom, from an unseen point of view. Each is
+   mild; together they read as covert filming, even for an innocent
+   product. Rewrite what the product does in everyday words.
+3. **"Match this exact photo" repeated,** above all about a real person's
+   face or hands or a branded product. Describe it plainly and keep
+   exact-match for the one detail that needs it.
+4. **A weapon as a size comparison** (lotgen-product).
+5. **The chat's history.** A long run of prompts in that vein can block a
+   mild one; the same prompt in a fresh chat is a fair test.
+
+Order of work: rewrite in plain language; cut the repeated brand names and
+the exact-match emphasis; remove any weapon comparison; then test the
+paragraphs one at a time to learn whether the text, a reference or the
+history is the trigger. After several honest rewrites that still block, say
+so and point the person to the provider's reason code or its policy on real
+brands and likenesses. Never state why something was blocked as a fact:
+nobody outside the provider can see that.
 
 ---
 

@@ -52,7 +52,7 @@ before the quote.
 |--|--|--|--|
 | **the look** — `set_lot_look` | the grade: genre, film stock, lighting, palette, camera language, appended to every shot at render time | nothing, and no time | hold a subject. It makes four different women look consistently lit |
 | **the chain** — `continuity_mode` on `update_scene` | the joint: this shot opens on the previous shot's final frame | **the lot renders one shot at a time** | a hard cut, and any shot that must open on something the previous one does not end on |
-| **the opening frame** — `set_start_frame` | one shot's first picture, exactly, from a still this workspace already holds | nothing, and no time | anything after frame one. The clip drifts from there like any other |
+| **the opening frame** — `set_start_frame` | one shot's first picture, from a still this workspace already holds: exactly, when the shot has no references; on Seedance with a pack, as a tagged first reference that keeps the maps (a close redraw; lotgen-refs) | nothing, and no time | anything after frame one. The clip drifts from there like any other |
 
 The fourth thing people reach for when they say "continuity" is a **reference
 pack**, which holds the *subject* rather than the grade or the joint. It has
@@ -217,7 +217,8 @@ shots still render in parallel.
 
 `create_ref_pack` makes a named set from stills this workspace already holds,
 including takes from other lots. `apply_ref_pack` mounts it on a shot;
-`set_scene_refs` attaches a single reference by public URL.
+`set_scene_refs` attaches a single reference by public URL: a picture, or on
+Seedance a motion clip or a track (lotgen-refs). Packs hold pictures only.
 
 **Send order is decided for you, and it is not the order you passed
 `asset_ids`.** The pack sorts creator first, then product map, then packshot,
@@ -229,6 +230,26 @@ reference is the one that never arrives.
 
 Check `ref_count` on the response. An empty error list is not proof anything
 attached.
+
+---
+
+## A RUNNING SERIES: THE BLOCKS ARE PASTED, NEVER RETYPED
+
+A UGC series is many short clips of one person, one product and one place,
+cut together later. The blocks that repeat (the character, the voice and
+accent, the product, the location) are written once, approved, and pasted
+word for word into every prompt; a paraphrase is a different person.
+
+- **"Same prompt, different dialogue":** keep everything and change only the
+  line and its delivery. If the new line names an object the shot does not
+  hold, say so rather than ignoring it.
+- **"Combine these two":** merge the two timelines so each action lands on
+  its word, and write the framing as one move (a medium portrait widening to
+  a medium shot), not two states.
+- **A correction to a repeated block** ("the box is always wrong", "the pen
+  is too big") is fixed in the block itself and carried into every later
+  prompt. Say that you changed the block, so the series never slides back to
+  the old wording.
 
 ---
 
@@ -390,14 +411,14 @@ render_project     one link per call, and the only thing here that spends
 ## CUTS BETWEEN SCENES: HANDOFFS, CALLBACKS, AND THE DOUBLE CLOSE-UP
 
 Everything above holds shots together inside a scene. An ad is several
-scenes, often rendered as separate multi-shot clips, and the BUL run
+scenes, often rendered as separate multi-shot clips, and one product ad run
 (2026-10-27, Seedance 2.5 in Higgsfield) planned the cuts BETWEEN them as
 carefully as the cuts within. Three rules came out of it:
 
 - **A shared handoff frame.** Where several openings lead into one body (ten
   hooks into one core), write one handoff frame every opening must end on:
   who is where, what their hands are doing, the light, the camera, and what
-  is NOT yet in frame (the BUL handoff kept the product out of every hook).
+  is NOT yet in frame (the handoff on that run kept the product out of every hook).
   Each hook's last shot is written to arrive at it, so any hook cuts into the
   core cleanly. In LOTGEN, make the frame once as a still. A hook lands on
   it exactly only as a keyframed clip (an opening and a closing frame,
@@ -407,14 +428,14 @@ carefully as the cuts within. Three rules came out of it:
 - **Callbacks.** Plant a prop or a moment early and pay it off later, and
   keep the plant in the references so it is the same object both times: the
   dome light that dies in the hook and again at the reveal, the chair leg
-  that stubs a toe, is later lit by the glow and caught by the flashlight,
+  that stubs a toe, is seen again twice later,
   the photo knocked crooked in one scene and straightened in another. Write
   the callback into both shots' prompts in the same words, and make the set
   reference with the plant in it, so the set is built from props that pay
   off rather than dressing.
 - **Never a close-up on both sides of a cut.** A scene that ends on a face
   in close-up must not open the next scene on the same close-up, or the cut
-  reads as a glitch. On the BUL run one scene had ended on the daughter's
+  reads as a glitch. On one product ad run one scene had ended on the daughter's
   face and the next opened on it; the fix was a new opening setup (an
   overhead of her hands in the drawer, matched to a frame the editor
   supplied) so the cut hid. Read the last setup of the scene before and the

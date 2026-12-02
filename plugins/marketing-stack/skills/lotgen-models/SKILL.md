@@ -227,6 +227,17 @@ So for a shot with a person in it on Seedance 2.5:
 | opens on, chains from, or references a person made anywhere else | EvoLink's `seedance-2.5`, which took a generated woman's chained frame on 2026-10-14 (one measurement; its own policy is unpublished) |
 | opens on a Seedream still of a person that was made WITH any reference picture (a person holding the product, made with the product's pack) | **not ARK**: refused, 2026-11-12. EvoLink's `seedance-2.5`, or Kling 4.0 with the person and the product as two references (below) |
 
+**A lot with `content_filter_off`** (`update_lot`, `lotgen-cost`) relaxes the
+provider's content filter only on EvoLink's Seedance 2.0 and 2.5, at 1.1x.
+ARK's Seedance has no such switch, so a shot that needs it renders on EvoLink.
+
+**A motion clip or a reference track** (`set_scene_refs`, `lotgen-refs`):
+Seedance 2.0 and 2.5 take both on every route (EvoLink, fal, ARK), on their
+reference route. A track goes to no other model: the quote refuses it by name.
+A clip also goes to the motion rows (Kling 3.0 Motion Control, Wan Animate
+Move and Replace, Wan Motion) and Kling O3 Reference. On Seedance the clip's
+seconds are billed; a track costs nothing extra.
+
 **The person-plus-product trap.** The shot an ad needs most, a person holding
 the product, is the one ARK cannot open on: the product needs its reference
 pictures to come out right, and a still made with reference pictures is not
@@ -245,7 +256,7 @@ trusted. Pick one, and tell the user which and why:
   other ARK customers can cast the same one.
 
 **To keep a person on ARK, make the person on ARK.** Compose the creator plate
-as a still on `seedream` (Seedream 5.0 on the same ARK key) from text alone, no
+as a still on `seedream` from text alone, no
 references, and use that file as it came back: no `edit_still`, no upscale,
 crop, reframe or text layer on any picture with the face in it. Then render the
 first video shot of the chain on ARK, and chain the rest on ARK so each shot
@@ -264,9 +275,189 @@ is the plate.
 
 ---
 
+## THE TWO BYTEPLUS ROWS TO KNOW: SEEDREAM 5.5 AND SEEDANCE 2.5 FLASH
+
+Both run on the direct ARK key. Each was rendered once here at its cheapest
+setting on 2026-11-24 and billed what it quoted; the other tiers are
+published figures. Quote before you render.
+
+**Seedream 5.5 is the default still.** Provider `seedream` with no model
+named renders `dola-seedream-5-5-261028` (since 2026-11-24): $0.020 a picture
+up to about 2.6 megapixels, $0.035 above, plus $0.008 for every input
+picture. Seedream 5.0 Pro (`dola-seedream-5-0-pro-260628`) is $0.045 and
+$0.09 with its first reference free, and is chosen by naming it. A person made on 5.5 from words alone
+holds on direct ARK Seedance: one such still was accepted as an opening
+frame on 2026-11-24 (one face, on Seedance 2.5 Flash), the same exception
+the section above describes for 5.0. A character map takes the default too.
+
+**Seedance 2.5 Flash is what the direct key renders when no model is
+named** (since 2026-11-24; it was 2.0 Fast). Provider `seedance`, model
+`dreamina-seedance-2-5-flash-261115`: $7.00 per million tokens against
+Seedance 2.5's $10.70, so a 5-second 720p clip is about $0.76 against $1.16.
+What it gives up: 480p and 720p only (no 1080p, no 4K), no draft mode, ten
+reference pictures where 2.5 takes thirty. Lengths are the same 4 to 30
+seconds. **A shot that must deliver at 1080p or 4K, or needs a draft, names
+Seedance 2.5** (`dreamina-seedance-2-5-260628`): on the default, a 1080p ask
+is rendered and quoted at 720p. On EvoLink the same
+model is `seedance-2.5-flash` ($0.091 a second at 480p, $0.195 at 720p,
+published), with reference pictures or one reference clip.
+`list_provider_models` shows which default this deployment runs.
+
+---
+
+## MAGI-2: 1080P AT A TENTH OF THE PRICE, AND HOW TO WRITE FOR IT
+
+Sand AI's model (released 2026-11-24), on the EvoLink key: provider
+`evolink`, model `magi-2`. Added 2026-11-26.
+
+**There is a direct route, and it renders.** Provider `sand` is MAGI-2 on a
+Sand AI key of the workspace's own, $0.08 a second as published. Sand AI
+admits API accounts one by one: a key from an account it has not admitted is
+stored, and its renders are refused with a sentence saying so, so check
+`list_providers` for a `sand` key with no `key_error`. MEASURED on 2026-12-01,
+five 5-second reference takes at 1080p 9:16, four submitted together: every
+one rendered, in 106 to 278 seconds, delivered 5.2 seconds for a 5-second
+ask, and held the referenced person and product. On the same prompts that
+garbled print through EvoLink (the table below), all five spelled every line
+right, the smallest included, with the product at two thirds, a third and a
+sixth of the frame. That is five takes against two a size on EvoLink, so
+read it as "much better so far", not a rate. Sand AI reports no charge to
+LOTGEN, so the bill is on Sand AI's own Usage page, not in `get_usage`'s
+actuals. Sand AI's published limits are per organization, shared by every
+key in it: five generations at once (more wait in Sand AI's queue) and 20
+new generations a minute. Direct also honours a seed (EvoLink's route has
+no seed field). It keeps the same limit as EvoLink on an opening frame
+beside references.
+
+**What it costs and what it makes.** $0.08 a second, sound included, and
+1080p is the only size. Clips run 4 to 30 whole seconds, so the least a take
+costs is $0.32 and a 5-second clip is $0.40. The same 4 seconds at 1080p on
+Seedance 2.5 through the same key quoted $2.955: about nine times more.
+Measured on 2026-11-26: a 4-second take quoted and billed $0.32 on the text
+route and on the image route, a 5-second reference take $0.40, each
+delivered 1080x1920 for a 9:16 ask in about 160 seconds. Running several
+at once does not slow them: eight submitted together on one key all
+finished in 143 to 170 seconds. Under upstream load it is another matter:
+some takes took 213 to 523 seconds that day, and on 2026-11-27 three took
+about 19 to 21 minutes and still delivered. So a long `rendering` is a wait,
+not a failure, and not a reason to stop batching; tell the person it can
+take twenty minutes on a bad afternoon rather than cancelling at five.
+
+**What it gives up.** No 480p or 720p, so there is no cheap draft: the cheap
+test is a 4-second clip. No draft-and-finalize. No seed and no negative
+prompt on the route, so say what you want and leave "no" out except for
+sound. It is not a tagged model: see the reference rules below.
+
+**Sound is a switch, and `quick_shot` leaves it off.** A take made with
+`quick_shot` came back with no sound track because the shot's `with_audio`
+was false, and a quoted line in the prompt does not turn it on. Set
+`with_audio: true` with `update_scene` (or on `add_scene`) before rendering
+anything with a voice. That is true of every native-audio model here, and
+it is the first thing to check when a clip is silent.
+
+**What it carries.**
+
+| You give it | Where it goes | What happened |
+|--|--|--|
+| Words only | text route | A believable person and room, twice. Both takes reordered the beats (a sip nobody asked for, before the line) and put a small mark on a plain sweatshirt |
+| An opening frame (`set_start_frame`) | image route | Opened on the still and kept the face, the room and the prop for all 4 seconds |
+| An opening and a closing frame (`continuity_mode: native_flf`) | image route, two pictures | Declared from the route's documentation; not rendered here |
+| Two or more reference pictures (up to 10) | reference route | A person from one still and a product from another, placed in a new location, both recognisable |
+| A character sheet beside one other reference | reference route | Took the back view, the wardrobe and the shoes from the sheet and matched the face, four takes of four, from a Seedream sheet and from a GPT Image 2 one (lotgen-map) |
+| Exactly one reference picture, no frame | image route, as the opening frame | LOTGEN's rule for every gateway model: one picture alone is the first frame, not a likeness. The take opened on the still's own room and then cut to the location the prompt described. Add a second reference, or set it as the frame on purpose |
+| An opening frame and references together | image route; the references are dropped | The quote says so. Only Seedance sends a frame beside its references (lotgen-refs) |
+| A reference clip or tracks | reference route (one clip, up to 5 tracks of 2 to 30 s) | Declared from the documentation; not rendered here |
+
+One take each, on one invented person and one invented product, so read
+the third column as "it can", not "it always does".
+
+**Naming references.** There are no tags. Number the pictures in the order
+they are attached and give each one a job and a limit, in a sentence:
+"Image 1 is the woman: take her face, hair and sweatshirt from it and
+nothing else; its kitchen is not the location. Image 2 is the product, kept
+exactly as shown." That wording is what carried both into a new setting.
+Without the limit a reference brings its background with it. On a lot with a
+reference pack LOTGEN appends its own numbered line; write yours to agree
+with it (`get_project` shows the order).
+
+**Writing the prompt.** Sand AI says the finished model fills in less of the
+story on its own than its preview did, so state more than you would for
+Seedance:
+
+- **Order:** who, where, what happens, the light, the camera, the sound.
+  Fixed things first, movement second.
+- **One action and one camera move** in a clip under ten seconds. Two linked
+  actions up to fifteen. Past fifteen, write a timed shot list: the setting
+  and the people once at the top, then a line for each shot with its
+  seconds, one framing, one move, one action, its line and its sounds. The
+  timings are a guide; the cuts land near them, not on them.
+- **A spoken line goes in double quotes with the speaker named**, inside the
+  shot it belongs to: `she says, "Okay, this one actually works."` Describing
+  what somebody says instead of quoting it is the common mistake. Keep it
+  short: about 10 words in a clip under ten seconds. Write the line in the
+  language it should be spoken in; do not ask for a translation.
+- **Name each sound by its source** and end with `no music` unless you want
+  a score. Left unsaid, the model chooses.
+- **From a still, write only what changes.** "What moves: ... What stays
+  still: ... Camera: ... Sound: ..." The picture already sets the scene, and
+  describing it again invites a second version of it. Anything that leaves
+  the frame needs a reason (a door, a turn), or it fades out.
+- **Where it is weak**, by Sand AI's own account: very fast motion breaks a
+  subject's path, a soundscape with many layers comes out thin, and flat 2D
+  animation moves too smoothly in wide shots.
+
+The structure and the limits above come from Sand AI's launch notes and
+from guides written in the model's first three days. What was run here is
+the table above: seven takes on 2026-11-26.
+
+**Against Seedance 2.5** (2026-11-26, the same prompt and the same opening
+still, one take each at 1080p 9:16, 4 seconds): from the still, both kept
+the person, the room and the prop, and both carried a sound track. From
+words alone both made a usable clip; MAGI-2 took more liberties with the
+order of the beats, in both of its takes. Nobody has yet compared the voices by ear or the two
+models over a long run of takes, so this is "close enough to use where it is
+strong", not "equal".
+
+**On real products** (2026-11-26, two products from their own photographs,
+MAGI-2 two takes a shot and Seedance 2.5 one, 21 takes in all across both
+tests; MAGI-2 $0.32 to $0.40 a take, Seedance $2.955 to $3.694):
+
+| What was asked | MAGI-2 | Seedance 2.5 |
+|--|--|--|
+| A person from a reference, holding the product | Kept the person's face in every take | Drifted to a younger face in all three reference takes |
+| A multi-part object, back and front, from photos | Closest to the photos, parts in the right places, the same in both takes | Right, a little slimmer |
+| Printed text, product filling the frame | Correct | Correct |
+| Printed text, product small in a person's hands | Garbled the mid-size words; drew the product about half size | Correct, right size |
+| Printed text, animated from a still that already held it | Garbled it in the first frames | Kept it legible |
+| A physical action in order (plug it in, pull a tape) | One product done backwards with a cut; the other done right but with the camera drifting off a static ask | Done as written, in one move |
+
+The MAGI-2 column is EvoLink's route; the direct `sand` route did not garble
+print in its first five takes (above).
+
+So: **MAGI-2 for a talking person and for the product as an object in its
+own shot; Seedance 2.5 when the print has to stay readable in somebody's
+hands, when the action has to be physically right, or when the shot opens on
+an approved still with print on it.** On MAGI-2, give a printed product its
+own close shot rather than asking for it beside a face, state its real size
+in the prompt, and check every word before mounting the take. Two takes of a
+shot on MAGI-2 cost a fifth of one on Seedance, so render two and pick.
+
+Render time through one EvoLink key: MAGI-2 about 160 seconds a take when
+the service is quiet (22 takes, eight of them at once) and 213 to 523 at
+busier times; Seedance 2.5 a median of 178 seconds over 7 (119 to 266).
+
+**When to choose it.** A 1080p delivery where the price matters, a long
+clip (up to 30 seconds in one take), a shot from a still, or a person and a
+product from references in a new setting. **When not to:** a shot that must
+open on an exact still and also carry maps (Seedance's tagged frame), a
+lot that renders on the direct BytePlus key, or a workflow that drafts at
+480p first.
+
+---
+
 ## SEEDANCE 2.5: WHAT IT ADDS, AND THE WORDS THAT HELD
 
-What follows was seen on one run, the BUL "Mom's Junk Drawer" ad
+What follows was seen on one product ad run
 (2026-10-27, Seedance 2.5 at 1080p in Higgsfield, with Seedream 5.0 Pro
 references), not through LOTGEN's own adapters. Treat each line as measured
 there and unmeasured here.
@@ -380,6 +571,8 @@ queueing four jobs.
 | a person on Seedance 2.5 | who made the face: ARK refuses one it did not make | the section above |
 | a product across several angles | the reference cap **on that model**, not on the marketplace | `list_provider_models` |
 | dialogue or sound inside the clip | makes audio, and whether it can be turned off | `list_providers`, then quote with `with_audio` |
+| a clip that follows a voice, a song or a sound you have | takes reference audio: Seedance 2.0 and 2.5 only | attach the track, then `estimate_render` or a dry run |
+| a clip that copies the motion of footage you have | takes a reference clip, and bills its seconds on Seedance | attach the clip, then quote with `mode: v2v` and `input_video_sec` |
 | a strict 9:16 or 4:5 delivery | the aspect list — several providers refuse 4:3, 3:4 and 4:5 outright | `estimate_render` with `aspect_ratio` |
 | anything longer than about ten seconds | the ceiling on the chosen row | `list_provider_models` |
 | fixing a clip you already have | this is not a render at all | `list_video_edit_tiers`, and `lotgen-post` |

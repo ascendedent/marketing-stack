@@ -39,6 +39,8 @@ title="Update upstream skills"
 [ "$flagged" -eq 1 ] && title="NEEDS REVIEW: update upstream skills"
 if gh pr view "$branch" --json state -q .state 2>/dev/null | grep -q OPEN; then
   gh pr edit "$branch" --title "$title" --body-file "$body"
+  # draft means flagged: keep that in step with the latest report
+  if [ "$flagged" -eq 1 ]; then gh pr ready "$branch" --undo || true; else gh pr ready "$branch" || true; fi
 else
   gh pr create --head "$branch" --base main --title "$title" --body-file "$body" $([ "$flagged" -eq 1 ] && echo --draft)
 fi

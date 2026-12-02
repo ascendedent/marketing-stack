@@ -7,9 +7,8 @@
   "plugins": [
     {
       "name": "marketing-stack",
-      "source": "./",
-      "description": "Every skill in the stack as one plugin. Third-party skills come from their authors' repos as git submodules.",
-      "skills": "./.claude/skills/"
+      "source": "./plugins/marketing-stack",
+      "description": "Every skill in the stack as one plugin. Third-party skills are credited to their authors in CREDITS.md."
     }
   ]
 }

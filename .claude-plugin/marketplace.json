@@ -1,0 +1,15 @@
+{
+  "name": "marketing-stack",
+  "description": "A full marketing team as skills: strategy, paid media, copy, creative, video, CRO, email, SEO, analytics and measurement.",
+  "owner": {
+    "name": "ascendedent"
+  },
+  "plugins": [
+    {
+      "name": "marketing-stack",
+      "source": "./",
+      "description": "Every skill in the stack as one plugin. Third-party skills come from their authors' repos as git submodules.",
+      "skills": "./.claude/skills/"
+    }
+  ]
+}

@@ -269,10 +269,11 @@ quote before you render.
   their with-video rate. On ARK a clip of a real person is refused unless
   Seedance made it in the last 30 days.
 - **A track is reference audio**: a voice, a song or a sound the clip should
-  follow. mp3 or wav, at most 15 MB. **Only Seedance 2.0 and 2.5 take it**
-  (EvoLink, fal, ARK), and it costs nothing extra. 2.0 takes up to 3 tracks of
-  2 to 15 s, 15 s in all, and only beside a reference picture or clip; 2.5
-  takes up to 10 of 2 to 30 s, 30 s in all, and alone is fine.
+  follow. mp3 or wav, at most 15 MB. **Only Seedance 2.0 and 2.5** (EvoLink,
+  fal, ARK) **and MAGI-2** (EvoLink, Sand AI direct) **take it**, and it costs
+  nothing extra. 2.0 takes up to 3 tracks of 2 to 15 s, 15 s in all, and only
+  beside a reference picture or clip; 2.5 takes up to 10 of 2 to 30 s, 30 s
+  in all, and alone is fine; MAGI-2 up to 5 of 2 to 30 s, 30 s in all.
 - **Refused, never dropped.** A shot with a track on any other model, a 2.0
   shot with a track and no picture, or a track out of its window is refused
   by name at the quote, before anything is spent. Detach the track or move

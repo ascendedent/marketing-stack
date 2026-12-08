@@ -11,46 +11,46 @@ the commit linked below. The authors keep all credit and their licences apply.
 
 | Skill | Original | Licence |
 |---|---|---|
-| `ab-testing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/ab-testing) | [licence](licenses/marketingskills.txt) |
+| `ab-testing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/ab-testing) | [licence](licenses/marketingskills.txt) |
 | `ad-copy` | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b/ad-copy) | [licence](licenses/copywriting-skills.txt) |
-| `ad-creative` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/ad-creative) | [licence](licenses/marketingskills.txt) |
-| `ads` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/ads) | [licence](licenses/marketingskills.txt) |
+| `ad-creative` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/ad-creative) | [licence](licenses/marketingskills.txt) |
+| `ads` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/ads) | [licence](licenses/marketingskills.txt) |
 | `ads-creative-development` | [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/ads-creative-development) | [licence](licenses/rampstack-skills.txt) |
-| `ai-seo` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/ai-seo) | [licence](licenses/marketingskills.txt) |
-| `algorithmic-art` | [anthropics/skills](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/algorithmic-art) | see original |
-| `analytics` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/analytics) | [licence](licenses/marketingskills.txt) |
+| `ai-seo` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/ai-seo) | [licence](licenses/marketingskills.txt) |
+| `algorithmic-art` | [anthropics/skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art) | see original |
+| `analytics` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/analytics) | [licence](licenses/marketingskills.txt) |
 | `animation-principles` | [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills/tree/b85e50c4cef5ff17aa2187a10d49d2dae9226c74/skills/animation-principles) | [licence](licenses/iart-motion-design-skills.txt) |
 | `art-direction` | [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/art-direction) | [licence](licenses/rampstack-skills.txt) |
 | `arxiv` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
-| `attribution` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/attribution) | [licence](licenses/marketingskills.txt) |
+| `attribution` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/attribution) | [licence](licenses/marketingskills.txt) |
 | `beat-sync-editing` | [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills/tree/b85e50c4cef5ff17aa2187a10d49d2dae9226c74/skills/beat-sync-editing) | [licence](licenses/iart-motion-design-skills.txt) |
-| `brand-guidelines` | [anthropics/skills](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/brand-guidelines) | see original |
+| `brand-guidelines` | [anthropics/skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/brand-guidelines) | see original |
 | `brand-identity` | [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/brand-identity) | [licence](licenses/rampstack-skills.txt) |
 | `build-reel` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
-| `canvas-design` | [anthropics/skills](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design) | see original |
+| `canvas-design` | [anthropics/skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design) | see original |
 | `catalog-search` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
-| `causal-detective` | [pymc-labs/CausalPy](https://github.com/pymc-labs/CausalPy/tree/994a4cd2d5bb142bdcd4cceb991e849b12890156/causalpy/skills/causal-detective) | [licence](licenses/causalpy.txt) |
-| `choosing-causalpy-methods` | [pymc-labs/CausalPy](https://github.com/pymc-labs/CausalPy/tree/994a4cd2d5bb142bdcd4cceb991e849b12890156/causalpy/skills/choosing-causalpy-methods) | [licence](licenses/causalpy.txt) |
+| `causal-detective` | [pymc-labs/CausalPy](https://github.com/pymc-labs/CausalPy/tree/d1c02375463293feeb284996bbdea56bf21853c7/causalpy/skills/causal-detective) | [licence](licenses/causalpy.txt) |
+| `choosing-causalpy-methods` | [pymc-labs/CausalPy](https://github.com/pymc-labs/CausalPy/tree/d1c02375463293feeb284996bbdea56bf21853c7/causalpy/skills/choosing-causalpy-methods) | [licence](licenses/causalpy.txt) |
 | `color-motion` | [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills/tree/b85e50c4cef5ff17aa2187a10d49d2dae9226c74/skills/color-motion) | [licence](licenses/iart-motion-design-skills.txt) |
-| `competitor-profiling` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/competitor-profiling) | [licence](licenses/marketingskills.txt) |
+| `competitor-profiling` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/competitor-profiling) | [licence](licenses/marketingskills.txt) |
 | `compliance-checker` | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b/compliance-checker) | [licence](licenses/copywriting-skills.txt) |
-| `conversion-tracking` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/conversion-tracking) | [licence](licenses/marketingskills.txt) |
-| `copy-editing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/copy-editing) | [licence](licenses/marketingskills.txt) |
+| `conversion-tracking` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/conversion-tracking) | [licence](licenses/marketingskills.txt) |
+| `copy-editing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/copy-editing) | [licence](licenses/marketingskills.txt) |
 | `copychief` | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b/copychief) | [licence](licenses/copywriting-skills.txt) |
-| `copywriting` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/copywriting) | [licence](licenses/marketingskills.txt) |
+| `copywriting` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/copywriting) | [licence](licenses/marketingskills.txt) |
 | `core-web-vitals` | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills/tree/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/core-web-vitals) | [licence](licenses/web-quality-skills.txt) |
 | `craft` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `creative-direction` | [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/creative-direction) | [licence](licenses/rampstack-skills.txt) |
-| `cro` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/cro) | [licence](licenses/marketingskills.txt) |
+| `cro` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/cro) | [licence](licenses/marketingskills.txt) |
 | `crossref` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
-| `customer-research` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/customer-research) | [licence](licenses/marketingskills.txt) |
+| `customer-research` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/customer-research) | [licence](licenses/marketingskills.txt) |
 | `design-system` | [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/design-system) | [licence](licenses/rampstack-skills.txt) |
 | `direct-response-copy` | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b/direct-response-copy) | [licence](licenses/copywriting-skills.txt) |
-| `directory-submissions` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/directory-submissions) | [licence](licenses/marketingskills.txt) |
+| `directory-submissions` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/directory-submissions) | [licence](licenses/marketingskills.txt) |
 | `doaj` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
-| `emails` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/emails) | [licence](licenses/marketingskills.txt) |
-| `flags-sdk` | [vercel/flags](https://github.com/vercel/flags/tree/5314a412a4b81ffb13c51bf3dfb69e6bfea39676/skills/flags-sdk) | [licence](licenses/vercel-flags.txt) |
-| `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/frontend-design) | see original |
+| `emails` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/emails) | [licence](licenses/marketingskills.txt) |
+| `flags-sdk` | [vercel/flags](https://github.com/vercel/flags/tree/002cc1000c65e20e38053c7c856d24d7e2f39e71/skills/flags-sdk) | [licence](licenses/vercel-flags.txt) |
+| `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design) | see original |
 | `google-books` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `gsap-core` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-core) | [licence](licenses/gsap-skills.txt) |
 | `gsap-frameworks` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-frameworks) | [licence](licenses/gsap-skills.txt) |
@@ -60,72 +60,72 @@ the commit linked below. The authors keep all credit and their licences apply.
 | `gsap-scrolltrigger` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-scrolltrigger) | [licence](licenses/gsap-skills.txt) |
 | `gsap-timeline` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-timeline) | [licence](licenses/gsap-skills.txt) |
 | `gsap-utils` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-utils) | [licence](licenses/gsap-skills.txt) |
-| `hyperframes` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/tree/031354d61abfa9aab5740f257dce2fd48e627a3f/skills/hyperframes) | [licence](licenses/hyperframes.txt) |
-| `hyperframes-cli` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/tree/031354d61abfa9aab5740f257dce2fd48e627a3f/skills/hyperframes-cli) | [licence](licenses/hyperframes.txt) |
+| `hyperframes` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/tree/fdbe6dad66531556934390c624dd8061f003b5ce/skills/hyperframes) | [licence](licenses/hyperframes.txt) |
+| `hyperframes-cli` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/tree/fdbe6dad66531556934390c624dd8061f003b5ce/skills/hyperframes-cli) | [licence](licenses/hyperframes.txt) |
 | `internet-archive` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `landing-page-copy` | [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b/landing-page-copy) | [licence](licenses/copywriting-skills.txt) |
-| `launch` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/launch) | [licence](licenses/marketingskills.txt) |
-| `lead-magnets` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/lead-magnets) | [licence](licenses/marketingskills.txt) |
-| `link-building` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/link-building) | [licence](licenses/marketingskills.txt) |
+| `launch` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/launch) | [licence](licenses/marketingskills.txt) |
+| `lead-magnets` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/lead-magnets) | [licence](licenses/marketingskills.txt) |
+| `link-building` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/link-building) | [licence](licenses/marketingskills.txt) |
 | `logo-animation` | [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills/tree/b85e50c4cef5ff17aa2187a10d49d2dae9226c74/skills/logo-animation) | [licence](licenses/iart-motion-design-skills.txt) |
 | `logo-design` | [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/logo-design) | [licence](licenses/rampstack-skills.txt) |
-| `lotgen-assets` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-assets) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-campaign` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-campaign) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-casting` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-casting) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-continuity` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-continuity) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-cost` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-cost) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-explainer` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-explainer) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-faceless` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-faceless) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-hook` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-hook) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-light` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-light) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-lot` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-lot) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-map` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-map) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-models` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-models) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-motion` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-motion) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-platform` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-platform) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-post` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-post) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-product` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-product) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-prompt` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-prompt) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-refs` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-refs) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-review` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-review) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-runway` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-runway) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-script` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-script) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-social` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-social) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-troubleshoot` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-troubleshoot) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-vocabulary` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-vocabulary) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-voice` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-voice) | [licence](licenses/lotgen-skills.txt) |
-| `lotgen-workspace` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/02e8d9f6cd28830b2e9f6255eb301fab09a47724/plugins/lotgen/skills/lotgen-workspace) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-assets` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-assets) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-campaign` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-campaign) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-casting` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-casting) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-continuity` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-continuity) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-cost` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-cost) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-explainer` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-explainer) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-faceless` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-faceless) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-hook` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-hook) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-light` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-light) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-lot` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-lot) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-map` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-map) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-models` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-models) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-motion` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-motion) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-platform` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-platform) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-post` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-post) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-product` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-product) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-prompt` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-prompt) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-refs` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-refs) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-review` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-review) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-runway` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-runway) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-script` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-script) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-social` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-social) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-troubleshoot` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-troubleshoot) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-vocabulary` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-vocabulary) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-voice` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-voice) | [licence](licenses/lotgen-skills.txt) |
+| `lotgen-workspace` | [ascendedent/lotgen-skills](https://github.com/ascendedent/lotgen-skills/tree/c1e2d68979ad352a5e10d0af93fa2101b777cb12/plugins/lotgen/skills/lotgen-workspace) | [licence](licenses/lotgen-skills.txt) |
 | `marketing-geo-experiments` | [narenaryan/agent-skills](https://github.com/narenaryan/agent-skills/tree/5f761e83a9d7bfaa6b999fddb6c77edc64c23e74/skills/marketing/marketing-geo-experiments) | [licence](licenses/narenaryan-agent-skills.txt) |
-| `marketing-ideas` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/marketing-ideas) | [licence](licenses/marketingskills.txt) |
-| `marketing-plan` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/marketing-plan) | [licence](licenses/marketingskills.txt) |
-| `marketing-psychology` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/marketing-psychology) | [licence](licenses/marketingskills.txt) |
-| `meridian-budget-optimization` | [google/meridian](https://github.com/google/meridian/tree/c7520ebb623138b2a9d19c15ddf0cb521faeaaa0/skills/meridian_budget_optimization) | [licence](licenses/meridian.txt) |
-| `meridian-doc-consultant` | [google/meridian](https://github.com/google/meridian/tree/c7520ebb623138b2a9d19c15ddf0cb521faeaaa0/skills/meridian_doc_consultant) | [licence](licenses/meridian.txt) |
-| `meridian-model-building` | [google/meridian](https://github.com/google/meridian/tree/c7520ebb623138b2a9d19c15ddf0cb521faeaaa0/skills/meridian_model_building) | [licence](licenses/meridian.txt) |
-| `meridian-result-visualization` | [google/meridian](https://github.com/google/meridian/tree/c7520ebb623138b2a9d19c15ddf0cb521faeaaa0/skills/meridian_result_visualization) | [licence](licenses/meridian.txt) |
-| `meridian-scenario-planner` | [google/meridian](https://github.com/google/meridian/tree/c7520ebb623138b2a9d19c15ddf0cb521faeaaa0/skills/meridian_scenario_planner) | [licence](licenses/meridian.txt) |
+| `marketing-ideas` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/marketing-ideas) | [licence](licenses/marketingskills.txt) |
+| `marketing-plan` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/marketing-plan) | [licence](licenses/marketingskills.txt) |
+| `marketing-psychology` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/marketing-psychology) | [licence](licenses/marketingskills.txt) |
+| `meridian-budget-optimization` | [google/meridian](https://github.com/google/meridian/tree/eeb4fce10ea825b8b47601c49930fa994a014734/skills/meridian_budget_optimization) | [licence](licenses/meridian.txt) |
+| `meridian-doc-consultant` | [google/meridian](https://github.com/google/meridian/tree/eeb4fce10ea825b8b47601c49930fa994a014734/skills/meridian_doc_consultant) | [licence](licenses/meridian.txt) |
+| `meridian-model-building` | [google/meridian](https://github.com/google/meridian/tree/eeb4fce10ea825b8b47601c49930fa994a014734/skills/meridian_model_building) | [licence](licenses/meridian.txt) |
+| `meridian-result-visualization` | [google/meridian](https://github.com/google/meridian/tree/eeb4fce10ea825b8b47601c49930fa994a014734/skills/meridian_result_visualization) | [licence](licenses/meridian.txt) |
+| `meridian-scenario-planner` | [google/meridian](https://github.com/google/meridian/tree/eeb4fce10ea825b8b47601c49930fa994a014734/skills/meridian_scenario_planner) | [licence](licenses/meridian.txt) |
 | `motion-art-direction` | [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills/tree/b85e50c4cef5ff17aa2187a10d49d2dae9226c74/skills/motion-art-direction) | [licence](licenses/iart-motion-design-skills.txt) |
 | `motion-background` | [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills/tree/b85e50c4cef5ff17aa2187a10d49d2dae9226c74/skills/motion-background) | [licence](licenses/iart-motion-design-skills.txt) |
 | `motion-design` | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill/tree/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design) | [licence](licenses/lottiefiles-motion-design.txt) |
-| `offers` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/offers) | [licence](licenses/marketingskills.txt) |
+| `offers` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/offers) | [licence](licenses/marketingskills.txt) |
 | `open-library` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `openalex` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
-| `popups` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/popups) | [licence](licenses/marketingskills.txt) |
-| `pricing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/pricing) | [licence](licenses/marketingskills.txt) |
-| `product-marketing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/product-marketing) | [licence](licenses/marketingskills.txt) |
-| `programmatic-seo` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/programmatic-seo) | [licence](licenses/marketingskills.txt) |
+| `popups` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/popups) | [licence](licenses/marketingskills.txt) |
+| `pricing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/pricing) | [licence](licenses/marketingskills.txt) |
+| `product-marketing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/product-marketing) | [licence](licenses/marketingskills.txt) |
+| `programmatic-seo` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/programmatic-seo) | [licence](licenses/marketingskills.txt) |
 | `pubmed-central` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `reel-team` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
 | `review-audit` | [motion-team/creative-strategy-skills](https://github.com/motion-team/creative-strategy-skills/tree/8e467a3547dcd2118e4d08fa58099553677d52ff/review-audit) | [licence](licenses/creative-strategy-skills.txt) |
-| `running-causalpy-experiments` | [pymc-labs/CausalPy](https://github.com/pymc-labs/CausalPy/tree/994a4cd2d5bb142bdcd4cceb991e849b12890156/causalpy/skills/running-causalpy-experiments) | [licence](licenses/causalpy.txt) |
-| `running-placebo-analysis` | [pymc-labs/CausalPy](https://github.com/pymc-labs/CausalPy/tree/994a4cd2d5bb142bdcd4cceb991e849b12890156/causalpy/skills/running-placebo-analysis) | [licence](licenses/causalpy.txt) |
-| `schema` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/schema) | [licence](licenses/marketingskills.txt) |
-| `seo-audit` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/seo-audit) | [licence](licenses/marketingskills.txt) |
+| `running-causalpy-experiments` | [pymc-labs/CausalPy](https://github.com/pymc-labs/CausalPy/tree/d1c02375463293feeb284996bbdea56bf21853c7/causalpy/skills/running-causalpy-experiments) | [licence](licenses/causalpy.txt) |
+| `running-placebo-analysis` | [pymc-labs/CausalPy](https://github.com/pymc-labs/CausalPy/tree/d1c02375463293feeb284996bbdea56bf21853c7/causalpy/skills/running-placebo-analysis) | [licence](licenses/causalpy.txt) |
+| `schema` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/schema) | [licence](licenses/marketingskills.txt) |
+| `seo-audit` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/seo-audit) | [licence](licenses/marketingskills.txt) |
 | `shot-composition` | [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills/tree/b85e50c4cef5ff17aa2187a10d49d2dae9226c74/skills/shot-composition) | [licence](licenses/iart-motion-design-skills.txt) |
-| `site-architecture` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/site-architecture) | [licence](licenses/marketingskills.txt) |
-| `sms` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/sms) | [licence](licenses/marketingskills.txt) |
-| `theme-factory` | [anthropics/skills](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/theme-factory) | see original |
+| `site-architecture` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/site-architecture) | [licence](licenses/marketingskills.txt) |
+| `sms` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/b985a4d730746020a35e0cc5b40b41ce09b296d4/skills/sms) | [licence](licenses/marketingskills.txt) |
+| `theme-factory` | [anthropics/skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory) | see original |
 | `unpaywall` | this repo | [MIT](https://github.com/ascendedent/marketing-stack/blob/main/LICENSE) |
-| `vercel-flags` | [vercel/flags](https://github.com/vercel/flags/tree/5314a412a4b81ffb13c51bf3dfb69e6bfea39676/skills/vercel-flags) | [licence](licenses/vercel-flags.txt) |
+| `vercel-flags` | [vercel/flags](https://github.com/vercel/flags/tree/002cc1000c65e20e38053c7c856d24d7e2f39e71/skills/vercel-flags) | [licence](licenses/vercel-flags.txt) |
 | `vercel-react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-best-practices) | see original |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines) | see original |

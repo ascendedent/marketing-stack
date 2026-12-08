@@ -83,6 +83,7 @@ not.
 | one object changed or swapped | `edit_take_video` | the people, their clothes, the setting, the motion and the timing |
 | one named thing GONE | `erase_from_take` | everything else, with the background rebuilt behind it |
 | the subject gone, the room kept | `clean_plate_take` | the scene, rebuilt behind whoever was in it |
+| the subject kept, the background gone | `remove_background` | the subject alone, on transparency: a PNG from a still, a WebM with alpha from a clip (say `subject: "object"` for a product). `model` picks one of nine still models or ten clip models, all on fal, each with its price in the tool's description; it also runs on an uploaded picture or clip reference. People do the same in the Background removal studio, `/create/background-removal` |
 | more resolution | `upscale_take` | everything, larger |
 | another aspect, nothing thrown away | `reframe_take` | the whole picture, with new edges painted |
 | a still changed | `edit_still` | the source's dimensions |

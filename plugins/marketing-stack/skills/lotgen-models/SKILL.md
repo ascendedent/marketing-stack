@@ -83,7 +83,7 @@ and the owner's (2026-10-26):
 | Kling | kling |
 | Seedance | seedance (BytePlus ARK) |
 | MiniMax Hailuo | minimax |
-| Wan 2.7, HappyHorse | alibaba |
+| Wan 2.7 and 3.0, HappyHorse, HappyWan | alibaba |
 | Grok Imagine | xai |
 | FLUX video | bfl_video |
 | Runway's own Gen-4.5 and Aleph | runway |
@@ -103,6 +103,11 @@ pictures, and cannot end on a frame), and say which.
 on the direct Kling key (`kling-4.0`), on fal (`kling/v4`), on EvoLink and on
 Runway; Seedance 2.5 US on fal takes thirty. Kling 3.0 on fal and direct takes
 one, so a two-picture pack on it sends only the first.
+
+**HappyWan (Alibaba, 2026-12-07) renders 2 to 45 seconds in one take,** with
+sound, a first and a last frame, and up to fifty reference pictures: direct as
+`happywan` on the alibaba key, or `happywan-1.0` on EvoLink. Both quote from
+the published per-second rate; neither has been measured against a bill.
 
 **fal, EvoLink and Runway's third-party shelf are the fallback,** taken only
 for one of these reasons, and the user is told which one:

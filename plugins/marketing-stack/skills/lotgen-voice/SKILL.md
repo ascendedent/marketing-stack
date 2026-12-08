@@ -132,9 +132,15 @@ the approved clips to even them out, and it flattened the light
 Mexican-American accent her persona called for. The person asked for the
 original reads back, and the cut ended up with two voices for one woman.
 
-- **Lock the voice before the second clip renders**, not after the tenth.
-  Audition it against the persona (age, region, accent, texture), with the
-  accent audible in the audition line itself.
+- **Lock the voice before the second clip renders**, not after the tenth,
+  and lock it from the model's own first take. Render the character's first
+  speaking take alone, with the voice described in words (age, region,
+  accent, texture); when it is approved, its speech becomes the voice track
+  for every later take of that character (below). A voice the clip model made
+  sits in the room it was rendered in, which a voice laid on from a voice
+  provider does not. An audition from a voice provider (`list_voices`, a
+  spoken shot) is the fallback when no take's voice is right, and a voice
+  changer over a finished take is the last resort.
 - **The accent lives in the read.** Write it into every clip's voice line in
   the same words (*"a warm, slightly husky voice with a light
   Mexican-American accent"*). A changer over a finished clip is a gamble on
@@ -144,11 +150,36 @@ original reads back, and the cut ended up with two voices for one woman.
   silent and voice them from one workspace voice that already has the accent
   (`list_voices`, then the free mix or `lipsync_take` above). That is the only
   path where the voice cannot drift.
-- **Staying on Seedance's own sound**, attach the locked audition as
-  reference audio on every row (above) and say *"she speaks in the voice of
-  the audio reference"*. Whether that holds an accent from clip to clip has
-  not been measured (2026-11-20); say so, and compare the first two clips by
-  ear before rendering the rest.
+- **Turning the approved take into the track.** `isolate_voice` on the
+  take's clip keeps the speech and drops music and noise; it lands as an
+  audio take of the same shot (`list_assets`). Pass its `get_asset_url` to
+  `set_scene_refs` on each later shot, where it is stored as reference audio.
+  A track is 2 to 30 s, and **one track holds one person**: a track with two
+  voices in it gives its first voice to whoever speaks first in the new take
+  (three attempts on Seedance 2.5 and MAGI-2, 2026-12-03, each man came out
+  in the other's voice). From a two-person take, `trim_take` (with
+  `mount: false`, or the cut replaces the shot's take) to a stretch where
+  only that person speaks. Then either attach the cut's own sound directly
+  (its audio asset in `list_assets`, an m4a: `set_scene_refs` converts it to
+  mp3 on the way in, room tone and all, 2 s or more), or run
+  `isolate_voice` on the cut first for speech without the room (that needs
+  4.6 s of sound or more). With no 2 s stretch of that person alone, render a
+  short take of them speaking alone.
+- **Name the track in the prompt** on every row: *"`@Audio1` is Dana's
+  voice: she speaks in exactly the voice of the audio reference, the same
+  timbre, age, pitch and accent, but says only the words above, not the
+  words in the reference."* Two people, two tracks, attached in the order of
+  their numbers: *"`@Audio1` is Dana's voice and `@Audio2` is Ray's voice …
+  only the person speaking moves their lips."* MEASURED 2026-12-03 on
+  Seedance 2.5 (EvoLink, 720p) and MAGI-2 (Sand AI direct) with 13.7 s
+  voice-provider auditions as the tracks: by one listener's ear every voice
+  matched its track closely, row to row and in a two-person row, and the
+  spoken words were the prompt's. Whatever the track holds is copied,
+  accent included (one stock voice read with an accent nobody asked for, and
+  every row followed), so listen to the track before it goes on a row. A
+  track cut from a rendered take the same way (5 s of Wan 3.0 speech with the
+  room in it, through `isolate_voice`) held the voice on two MAGI-2 rows with
+  new lines, by the same listener's ear.
 - **A second character keeps their own voice**, chosen the same way. One
   changer pass over a two-person clip turns both of them into one voice.
 
@@ -248,12 +279,21 @@ Read the refusal. Every one of them names the gap.
 ## A TRACK THE CLIP SHOULD FOLLOW: REFERENCE AUDIO ON SEEDANCE
 
 A third way, and it is not a voice pass at all: an mp3 or wav attached to the
-shot as **reference audio**, which Seedance 2.0 and 2.5 render the clip from.
+shot as **reference audio**, which Seedance 2.0 and 2.5 and MAGI-2 render the
+clip from.
 A voice to speak in, a song to move to, a sound to sync with.
 
-- **Only Seedance 2.0 and 2.5 take it** (EvoLink, fal, ARK direct), at no
-  extra charge. Any other model refuses the render by name rather than
-  ignoring the track.
+- **Only Seedance 2.0 and 2.5** (EvoLink, fal, ARK direct) **and MAGI-2**
+  (EvoLink, Sand AI direct) **take it**, at no extra charge. Any other model
+  refuses the render by name rather than ignoring the track. Measured on
+  Seedance 2.5 on EvoLink and MAGI-2 on Sand AI (2026-12-03, see "lock the
+  voice" above); the other routes are unrun.
+- **Wan 3.0 takes no track here, but a fixed seed held its voice.** Three
+  rows with different lines, the same `seed`, the same reference picture and
+  the voice described in the same words (2026-12-03, Wan 3.0 on the direct
+  Alibaba key): one listener heard the same person in all three. Three rows,
+  one voice; the seed is the lever, so keep it and the voice words identical
+  on every row of that character.
 - **Attach it like any reference**: `set_scene_refs` with the file's URL,
   `import_from_drive` into the shot, or the editor's reference strip. At most
   15 MB (12 MB through the editor's upload).
@@ -302,7 +342,8 @@ The same ElevenLabs key makes more than speech.
 - **An episode's assembly does not take a generated bed.** Its disclosure
   says the music is not generated, so `assemble_episode` names the
   difference and waits; upload a licensed track for an episode, or lay the
-  generated bed in Premiere.
+  generated bed in Premiere. A song that IS the content is the one exception:
+  `song_asset_id` (`lotgen-song`).
 
 ---
 

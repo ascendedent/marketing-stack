@@ -52,7 +52,16 @@ before the quote.
 |--|--|--|--|
 | **the look** — `set_lot_look` | the grade: genre, film stock, lighting, palette, camera language, appended to every shot at render time | nothing, and no time | hold a subject. It makes four different women look consistently lit |
 | **the chain** — `continuity_mode` on `update_scene` | the joint: this shot opens on the previous shot's final frame | **the lot renders one shot at a time** | a hard cut, and any shot that must open on something the previous one does not end on |
-| **the opening frame** — `set_start_frame` | one shot's first picture, from a still this workspace already holds: exactly, when the shot has no references; on Seedance with a pack, as a tagged first reference that keeps the maps (a close redraw; lotgen-refs) | nothing, and no time | anything after frame one. The clip drifts from there like any other |
+| **the opening frame** — `set_start_frame` | one shot's first picture, from a still this workspace already holds: exactly, when the shot has no references; on Seedance with a pack, as a tagged first reference that keeps the maps (a close redraw; lotgen-refs); on Wan 3.0 direct and MAGI-2 the frame alone, the pack dropped and the quote saying so, so the still must already show the person and the product. Wan 3.0 on fal takes no opening frame | nothing, and no time | anything after frame one. The clip drifts from there like any other |
+
+An approved still, MEASURED 2026-12-03 (one take each, 5 s, 1080p): a person
+holding a printed product, the product alone, and a person talking, each from
+a still drawn from the photos, on Wan 3.0 direct, MAGI-2 (Sand AI) and
+Seedance 2.5 (EvoLink). All nine opened on the still, kept the person, and
+kept every line of print, the smallest included. Wan 3.0 and MAGI-2 sent the
+still alone; Seedance sent it with the photos and opened on a close redraw.
+So for a shot with an approved still, the model can be chosen for what the
+shot shows; the still does not force Seedance.
 
 The fourth thing people reach for when they say "continuity" is a **reference
 pack**, which holds the *subject* rather than the grade or the joint. It has
